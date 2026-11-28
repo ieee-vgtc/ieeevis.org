@@ -76,6 +76,8 @@ interface RawSlot {
   offset_end: number | null;
   /** Seconds into the session's YouTube recording where this talk starts. */
   youtube_start_time?: number | null;
+  /** usually null, override recording from the session in exceptional circumstances */
+  youtube_url?: string | null;
 }
 
 export const fetchAllPapers = async () => fetchAll<Paper>("paper");
@@ -379,6 +381,7 @@ function buildTimeSlots({
         time_start: start,
         time_end: end,
         youtube_start_time: slot.youtube_start_time ?? null,
+        youtube_url: slot.youtube_url ?? null,
         authors: paper?.authors || slot.contributors || [],
         abstract: paper?.abstract || null,
         uid: slot.paper_id || "",

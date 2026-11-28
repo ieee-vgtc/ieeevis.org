@@ -19,6 +19,8 @@ export interface ProgramTimeSlot {
   time_end: string;
   /** Seconds into the session's YouTube recording where this talk starts. */
   youtube_start_time?: number | null;
+  /** usually null, override recording from the session in exceptional circumstances */
+  youtube_url: string | null;
   authors: ProgramPerson[];
   abstract: NullableString;
   uid: string;
