@@ -47,6 +47,8 @@ export interface ProgramSession {
   time_end: string;
   discord_link: NullableString;
   youtube_url: NullableString;
+  /** Seconds into the room's YouTube recording where this session starts. */
+  youtube_start_time?: number | null;
   /** Overrides the event's description/url when events share one entry (e.g. panels). */
   description?: NullableString;
   url?: NullableString;

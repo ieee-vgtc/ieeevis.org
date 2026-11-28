@@ -109,9 +109,9 @@ const presentersOf = (slot: ProgramTimeSlot): ProgramPerson[] =>
   slot.presenters ?? slot.contributors?.map((name) => ({ name })) ?? [];
 
 // The session's recording on YouTube. A recording can cover a whole day in
-// the room, so start it at the session's first presentation. Sessions have no
-// offset of their own, only their presentations (slots.youtube_start_time).
-const startTimes = session.time_slots
+// the room, so start it at the session's first presentation. Some sessions have no
+// offset of their own, so we fall back to their presentations (slots.youtube_start_time).
+const startTimes = session.youtube_start_time != null ? [session.youtube_start_time] : session.time_slots
   .map((slot) => slot.youtube_start_time)
   .filter((start): start is number => start != null && start >= 0);
 const videoEmbedUrl = youtubeEmbedUrl(
