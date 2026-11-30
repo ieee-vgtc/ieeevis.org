@@ -43,6 +43,8 @@ interface RawSession {
   session_chairs: RawSessionChair[] | null;
   session_youtube_url: NullableString;
   session_youtube_id?: NullableString;
+  /** Seconds into the room's YouTube recording where this session starts. */
+  youtube_start_time?: number | null;
   discord_url: NullableString;
   virtual: boolean;
   event_description?: NullableString;
@@ -312,6 +314,7 @@ function buildSessionList({
         : session.session_youtube_id
           ? `https://www.youtube.com/watch?v=${session.session_youtube_id}`
           : session.session_youtube_url,
+      youtube_start_time: session.youtube_start_time ?? null,
       description: sharedDescription(session),
       other_location: session.other_location || null,
       other_location_url: session.other_location_url || null,
