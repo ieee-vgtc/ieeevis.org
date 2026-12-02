@@ -131,10 +131,10 @@ menu:
                   #   description: "Volunteer to review submissions in Precision Conference Solutions (PCS)"
                   #   url: "https://new.precisionconference.com/review_volunteering"
                   #   is_external: true
-          # - text: "Elections"
-          #   description: "Register to vote and nominate/review candidates for the VSC/VEC"
-          #   url: "/info/elections"
-          #   is_new: false
+                  - text: "Elections"
+                    description: "Register to vote and nominate/review candidates for the VSC/VEC"
+                    url: "/info/elections"
+                    is_new: true
 
           - heading: "Supporters"
             heading_url: "/supporters"
