@@ -224,10 +224,12 @@ const eventUrl = workshopSession
 
 // The talk's recording: its session's YouTube video, cued to where the talk
 // starts in it.
+// but if a youtube_url is set for the slot, this overrides the session's url
+const youtube_url = presentation && (presentation.slot.youtube_url ?? presentation.session.youtube_url);
 const videoEmbedUrl =
   presentation &&
   youtubeEmbedUrl(
-    presentation.session.youtube_url,
+    youtube_url,
     presentation.slot.youtube_start_time,
   );
 
