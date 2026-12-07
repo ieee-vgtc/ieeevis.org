@@ -71,6 +71,7 @@ export const features = {
     "/info/plenary",
     "/info/presenter-information",
     "/info/program",
+    "/info/inclusion",
     "/info/registration-and-travel",
     "/info/social-events",
     "/info/visinpractice/",
