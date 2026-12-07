@@ -97,7 +97,9 @@ async function load_jobs(): Promise<Job[]> {
   });
 }
 
-const jobs = await load_jobs();
+const jobs = await Promise.resolve([] as any);
+// set up when the job board is ready
+// await load_jobs();
 
 // The form's "Position Type" wording is not fixed here, so sections are built
 // from whatever answers come back, ordered to match how postings have been
@@ -138,47 +140,44 @@ const sections = [...new Set(jobs.map((job) => job.type))]
 
   <h2>Job Postings</h2>
 
-  {
-    jobs.length === 0 ? (
-      <p>
-        No job postings have been submitted yet. Postings will appear here as
-        they come in, so please check back closer to the conference — and if you
-        are hiring, use the <a href={JOBS_FORM_URL}>form above</a> to be listed.
-      </p>
-    ) : (
-      sections.map((section) => (
-        <section class="mb-8">
-          <h3>{section.heading}</h3>
+  {jobs.length === 0 ? (
+    <p>
+      No job postings have been submitted yet. Postings will appear here as they
+      come in, so please check back closer to the conference — and if you are
+      hiring, use the <a href={JOBS_FORM_URL}>form above</a> to be listed.
+    </p>
+  ) : (
+    sections.map((section) => (
+      <section class="mb-8">
+        <h3>{section.heading}</h3>
 
-          {section.jobs.map((job) => (
-            <div class="mb-6">
-              <h4 class="mb-1">
-                {job.url ? (
-                  <a href={job.url}>
-                    {job.title} at {job.affiliation}
-                  </a>
-                ) : (
-                  job.title
-                )}
-              </h4>
+        {section.jobs.map((job) => (
+          <div class="mb-6">
+            <h4 class="mb-1">
+              {job.url ? (
+                <a href={job.url}>
+                  {job.title} at {job.affiliation}
+                </a>
+              ) : (
+                job.title
+              )}
+            </h4>
 
-              <ul class="mt-0">
-                {job.location && <li>Location: {job.location}</li>}
-                {job.start && <li>Start date: {job.start}</li>}
-                {job.flexible && <li>Start time flexible? {job.flexible}</li>}
-                {job.contact && (
-                  <li>
-                    Contact:{" "}
-                    {<a href={`mailto:${job.contact}`}>{job.contact}</a>}
-                  </li>
-                )}
-              </ul>
-            </div>
-          ))}
-        </section>
-      ))
-    )
-  }
+            <ul class="mt-0">
+              {job.location && <li>Location: {job.location}</li>}
+              {job.start && <li>Start date: {job.start}</li>}
+              {job.flexible && <li>Start time flexible? {job.flexible}</li>}
+              {job.contact && (
+                <li>
+                  Contact: {<a href={`mailto:${job.contact}`}>{job.contact}</a>}
+                </li>
+              )}
+            </ul>
+          </div>
+        ))}
+      </section>
+    ))
+  )}
 
   <h2>Contact</h2>
 
@@ -188,17 +187,22 @@ const sections = [...new Set(jobs.map((job) => job.type))]
   </p>
 
   <ul>
-    <li>Lijie Yao, <em>Xi’an Jiaotong-Liverpool University</em></li>
-    <li>Carmen Hull, <em>Northeastern University</em></li>
-    <li>Takanori Fujiwara, <em>University of Arizona</em></li>
+    <li>
+      Lijie Yao, <em>Xi’an Jiaotong-Liverpool University</em>
+    </li>
+    <li>
+      Carmen Hull, <em>Northeastern University</em>
+    </li>
+    <li>
+      Takanori Fujiwara, <em>University of Arizona</em>
+    </li>
   </ul>
 
   <p>
     email: <a href="mailto:community@ieeevis.org">community@ieeevis.org</a>
   </p>
 
-  {
-    /*
+  {/*
     Postings that were hand-maintained in the previous jobs.md, kept here for
     reference until they come through the posting form's sheet. This is a JS
     comment, so none of it is rendered.
@@ -385,6 +389,5 @@ const sections = [...new Set(jobs.map((job) => job.type))]
     Start date: 3/1/2026
     Start time flexible? Yes
     Contact Databricks, Contact Kanit (kanit.w at databricks)
-    */
-  }
+    */}
 </PageLayout>

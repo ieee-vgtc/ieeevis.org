@@ -3,7 +3,6 @@ import PageLayout from "../../layouts/PageLayout.astro";
 import ProgramHeader from "../../components/ProgramHeader.astro";
 import { fetchAllPapers, fetchAllSessions } from "../../utils/paperData";
 import { withBaseURL } from "../../utils/withBaseURL";
-import { venueRoomHref } from "../../utils/venueLink";
 import {
   getProgramEventTypeLabel,
   groupProgramTypeOptions,
@@ -764,13 +763,6 @@ const frontmatter = {
                         data-session-title={session.title}
                         data-session-event={session.eventTitle}
                         data-session-room={session.room}
-                        data-venue-href={
-                          venueRoomHref(
-                            session.track,
-                            session.startISO,
-                            session.title,
-                          ) ?? undefined
-                        }
                         data-type={session.eventType}
                         data-session-type={session.eventType}
                         data-day-group={dayGroup.dayKey}
@@ -915,13 +907,6 @@ const frontmatter = {
                           data-session-title={session.title}
                           data-session-event={session.eventTitle}
                           data-session-room={session.room}
-                          data-venue-href={
-                            venueRoomHref(
-                              session.track,
-                              session.startISO,
-                              session.title,
-                            ) ?? undefined
-                          }
                           data-type={session.eventType}
                           data-session-type={session.eventType}
                           data-day-group={dayGroup.dayKey}
@@ -1523,16 +1508,7 @@ const frontmatter = {
             if (room === "TBA") {
               tempRoom = "Room to be announced";
             }
-            // A link to the room on the venue map when it's on the map.
-            const venueHref = bar.getAttribute("data-venue-href");
-            if (venueHref && room !== "TBA") {
-              const link = document.createElement("a");
-              link.href = venueHref;
-              link.textContent = tempRoom;
-              overlayRoom.replaceChildren(link);
-            } else {
-              overlayRoom.textContent = tempRoom;
-            }
+            overlayRoom.textContent = tempRoom;
           }
           overlayMeta.textContent = [type, event].filter(Boolean).join(" · ");
 

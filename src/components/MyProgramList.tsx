@@ -44,7 +44,7 @@ type MyProgram = {
 };
 
 /** When and where, by session path and by paper id; built from the program. */
-type When = { start: string; end: string; room: string; venue?: string };
+type When = { start: string; end: string; room: string };
 type Times = Record<string, When>;
 export type TimeIndex = { sessions: Times; papers: Times };
 
@@ -90,7 +90,7 @@ function whenAndWhere(when: When | undefined): ReactNode {
       {when.room && (
         <>
           {" · "}
-          {when.venue ? <a href={when.venue}>{when.room}</a> : when.room}
+          {when.room}
         </>
       )}
     </>
