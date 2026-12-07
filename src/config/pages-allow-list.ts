@@ -66,12 +66,12 @@ export const features = {
     "/info/program/week-at-a-glance/",
 
     "/info/awards",
-    // "/info/invited-speakers",
+    "/info/invited-speakers",
     "/info/local-events",
     "/info/plenary",
-    // "/info/presenter-information",
-    // "/info/program",
-    // "/info/registration-and-travel",
+    "/info/presenter-information",
+    "/info/program",
+    "/info/registration-and-travel",
     "/info/social-events",
     "/info/visinpractice/",
     // for working on the program pages, we want to disable the program page until it's ready

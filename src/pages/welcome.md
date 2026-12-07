@@ -7,7 +7,7 @@ event_date: "November 9 to 13"
 logo_src: /assets/vis2027_logo.svg
 contact: general_chair@ieeevis.org
 image_src: /assets/corncobs.jpg
-image_alt: "A photo of Boston in fall. Photo from wikimedia."
+image_alt: "The famous corncob apartment buildings. Photo from wikimedia."
 active_nav: None
 ---
 
