@@ -13,7 +13,8 @@ function getSidebarSections(name: string) {
       ?.find((s: any) => s.heading === "Call for Participation");
     return subsection?.columns ?? [];
   }
-  return load_yaml(`./src/data/sidebars/${name}.yml`);
+  // A sidebar file with every entry commented out parses as null.
+  return load_yaml(`./src/data/sidebars/${name}.yml`) ?? [];
 }
 
 const sections = getSidebarSections(sidebar_data_path);

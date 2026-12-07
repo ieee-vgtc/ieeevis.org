@@ -221,7 +221,7 @@ export const OFFSITE_MAP_URLS: Record<string, string> = {
 export interface RegistrationHours {
   /** Conference-local date, YYYY-MM-DD. */
   date: string;
-  /** 24-hour Boston time, HH:MM. Null until the hours are set. */
+  /** 24-hour Chicago time, HH:MM. Null until the hours are set. */
   open: string | null;
   close: string | null;
   note?: string;
@@ -233,16 +233,16 @@ export const REGISTRATION = {
   locationConfirmed: true,
   hours: [
     {
-      date: "2026-11-08",
+      date: "2027-11-08",
       open: "15:00",
       close: "18:00",
       note: "Badge pickup only, no conference program",
     },
-    { date: "2026-11-09", open: "07:00", close: "17:00" },
-    { date: "2026-11-10", open: "07:00", close: "17:00" },
-    { date: "2026-11-11", open: "07:00", close: "17:00" },
-    { date: "2026-11-12", open: "07:30", close: "17:00" },
-    { date: "2026-11-13", open: "07:30", close: "13:00" },
+    { date: "2027-11-09", open: "07:00", close: "17:00" },
+    { date: "2027-11-10", open: "07:00", close: "17:00" },
+    { date: "2027-11-11", open: "07:00", close: "17:00" },
+    { date: "2027-11-12", open: "07:30", close: "17:00" },
+    { date: "2027-11-13", open: "07:30", close: "13:00" },
   ] satisfies RegistrationHours[],
 };
 
@@ -252,6 +252,6 @@ export const SPEAKER_PREP = {
   where: "Independence A",
 };
 
-/** Boston is on Eastern Standard Time for the whole conference week. */
+/** Chicago is on Central Standard Time for the whole conference week. */
 export const VENUE_UTC_OFFSET = "-05:00";
-export const VENUE_TIME_ZONE = "America/New_York";
+export const VENUE_TIME_ZONE = "America/Chicago";

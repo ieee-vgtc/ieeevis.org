@@ -1,5 +1,5 @@
 ---
-title: VIS 2026 Accessibility
+title: VIS 2027 Accessibility
 description: "Accessibility at IEEE VIS: how to communicate your needs and what accommodations the conference provides for attendees."
 layout: /src/layouts/PageLayout.astro
 active_nav: "Attend"
@@ -9,7 +9,7 @@ contact: accessibility@ieeevis.org
 IEEE VIS seeks to cultivate an environment that encourages participation and inclusion.
 
 <!--
-If you like to learn about our VIS Accessibility Guide for VIS 2026 authors on how to make your pdf accessible, please refer to [this guide](/year/2026/info/call-participation/accessible-pdf).
+If you like to learn about our VIS Accessibility Guide for VIS 2027 authors on how to make your pdf accessible, please refer to [this guide](/year/2027/info/call-participation/accessible-pdf).
 We also encourage speakers to [ensure that their talks are accessible](http://www.sigaccess.org/welcome-to-sigaccess/resources/accessible-presentation-guide/).
 -->
 

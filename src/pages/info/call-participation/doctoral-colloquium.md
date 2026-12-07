@@ -1,6 +1,6 @@
 ---
 title: Doctoral Colloquium - Call For Participation
-description: "Call for participation in the IEEE VIS 2026 Doctoral Colloquium, where Ph.D. students present their work and get feedback from senior researchers."
+description: "Call for participation in the IEEE VIS 2027 Doctoral Colloquium, where Ph.D. students present their work and get feedback from senior researchers."
 layout: /src/layouts/PageLayout.astro
 active_nav: "Contribute"
 sidebar: call-for-participation
@@ -9,7 +9,7 @@ contact: doctoral_coll@ieeevis.org
 
 ## General Information
 
-We solicit submissions to the doctoral colloquium (DC) for IEEE VIS 2026. The DC is a single-day, invitation-only event taking place the day before IEEE VIS on Sunday, Nov. 8, 2026. Participating Ph.D. students present their proposed dissertation work and receive feedback from leading senior visualization researchers. We invite contributions from student communities involved in all areas of visualization.
+We solicit submissions to the doctoral colloquium (DC) for IEEE VIS 2027. The DC is a single-day, invitation-only event taking place the day before IEEE VIS on Sunday, Nov. 8, 2027. Participating Ph.D. students present their proposed dissertation work and receive feedback from leading senior visualization researchers. We invite contributions from student communities involved in all areas of visualization.
 
 The colloquium will allow students to discuss their research directions in a supportive atmosphere with a panel of distinguished leaders and with their peers. Students can expect helpful feedback and fresh perspectives on their research topics and possible career paths and will have the opportunity to interact closely with expert researchers in their field. The colloquium will support community-building by connecting early-career and established researchers in a welcoming and mentorship-forward environment.
 
@@ -31,9 +31,9 @@ We may be able to fund conference registration for **all** participating student
 
 ## Submissions
 
-The deadline for DC submissions is **May 29, 2026** at 11:59pm (23:59) **Anywhere on Earth [(AoE)](https://time.is/Anywhere_on_Earth)**.
+The deadline for DC submissions is **May 29, 2027** at 11:59pm (23:59) **Anywhere on Earth [(AoE)](https://time.is/Anywhere_on_Earth)**.
 
-Notification: **June 26, 2026**
+Notification: **June 26, 2027**
 
 Applicants to the Doctoral Colloquium should submit:
 
@@ -52,8 +52,8 @@ Student submissions will be reviewed by the DC Chairs and selections will be mad
 
 ## Doctoral Colloquium Chairs
 
-- Michael Behrisch, _Utrecht University_
-- Michael Correll, _Northeastern University_
-- Cindy Xiong-Bearfield, _Georgia Tech University_
+- Hyeok Kim, _KAIST_
+- Rebecca Williams, _University of Maryland, Baltimore County_
+- Fumeng Yang, _University of Maryland, College Park_
 
 Contact VIS DC co-chairs: [doctoral_coll@ieeevis.org](mailto:doctoral_coll@ieeevis.org)

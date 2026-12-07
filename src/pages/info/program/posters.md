@@ -1,15 +1,15 @@
 ---
 title: Posters
-description: "The IEEE VIS 2026 poster program. Accepted posters will be listed here; see the call for posters to submit your own work."
+description: "The IEEE VIS 2027 poster program. Accepted posters will be listed here; see the call for posters to submit your own work."
 layout: /src/layouts/PageLayout.astro
 contact: posters@ieeevis.org
 sidebar: program
 active_nav: "Program"
 ---
 
-The posters program is still to be determined! You are likely looking for the call for posters, which can be found [here](/year/2026/info/call-participation/posters/)
+The posters program is still to be determined! You are likely looking for the call for posters, which can be found [here](/year/2027/info/call-participation/posters/)
 
-<!-- This is the list of accepted posters for VIS 2026. -->
+<!-- This is the list of accepted posters for VIS 2027. -->
 
 <!-- ---------------------------------------------------------------------------------- -->
 

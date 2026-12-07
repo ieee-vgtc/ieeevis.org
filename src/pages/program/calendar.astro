@@ -16,7 +16,7 @@ import {
 } from "../../utils/week-of-utils";
 
 // TODO make environment variable to easily set up for future years
-const CONFERENCE_TIME_ZONE = "US/Eastern";
+const CONFERENCE_TIME_ZONE = "US/Central";
 const PIXELS_PER_MINUTE = 1.18;
 const MIN_TIMELINE_HEIGHT = 560;
 const TIMELINE_BUFFER_MINUTES = 0;
@@ -668,7 +668,7 @@ const frontmatter = {
         style={`--calendar-day-count: ${dayGroups.length}; --calendar-column-count: ${dayGroups.length}; --timeline-height: ${timelineHeightPx}px; --timeline-start-minute: ${timelineStartMinute}; --timeline-minute-span: ${timelineMinuteSpan};`}
       >
         <div class="calendar-timeline-header">
-          <div class="calendar-time-header" data-time-header>Boston</div>
+          <div class="calendar-time-header" data-time-header>Chicago</div>
           {
             dayGroups.map((dayGroup) => (
               <div class="calendar-day-header-compact">
@@ -833,7 +833,7 @@ const frontmatter = {
           >
             <div class="calendar-timeline-header">
               <div class="calendar-time-header" data-time-header>
-                Boston
+                Chicago
               </div>
               {dayGroup.rooms.map((roomGroup) => (
                 <div
@@ -1240,10 +1240,10 @@ const frontmatter = {
         for (const header of timeHeaders) {
           header.textContent =
             mode === "conference"
-              ? "Boston"
+              ? "Chicago"
               : mode === "local"
                 ? "Local"
-                : "Boston | Local";
+                : "Chicago | Local";
         }
       };
 

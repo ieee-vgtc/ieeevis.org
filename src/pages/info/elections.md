@@ -36,7 +36,7 @@ Thank you for participating and contributing to the future of IEEE VIS!
 
 # Contact
 
-IEEE VIS 2026 Community/Meetups/Election Chairs:
+IEEE VIS 2027 Community/Meetups/Election Chairs:
 
 - Kyle Hall, _Temple University_
 - Lijie Yao, _Xi’an Jiaotong-Liverpool University_

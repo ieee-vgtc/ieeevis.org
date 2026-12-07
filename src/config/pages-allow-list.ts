@@ -8,8 +8,8 @@ export const features = {
     enabled: true,
     sourceType:
       //
-      // "localTest",
-      "prod",
+      "localTest",
+    // "prod",
     // The prod sources are raw table dumps (see src/scripts/get-data.sh); the
     // session/event/room/timeblock/slot files are merged into a program by
     // fetchAllSessions. The localTest sources are a previous year's already
@@ -45,8 +45,8 @@ export const features = {
   activePathOverrides: [
     // "/info/invited-speakers/keynote-speaker",
     // "/info/awards/best-paper-awards",
-    "/info/awards/vgtc-awards",
-    "/info/awards/test-of-time-awards",
+    // "/info/awards/vgtc-awards",
+    // "/info/awards/test-of-time-awards",
   ],
 
   /**
@@ -75,14 +75,14 @@ export const features = {
     "/info/social-events",
     "/info/visinpractice/",
     // for working on the program pages, we want to disable the program page until it's ready
-    // "/program",
+    "/program",
   ],
 } as const;
 
 export type Features = typeof features;
 
 /**
- * Strips the configured base path (e.g. "/year/2026") from a pathname so
+ * Strips the configured base path (e.g. "/year/2027") from a pathname so
  * `inactivePathPrefixes`/`activePathOverrides` can be written as plain paths
  * regardless of deployment base.
  */

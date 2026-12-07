@@ -180,7 +180,7 @@ const sessionHref =
     `/program/session/${presentation.session.event_prefix}-${presentation.session.session_id}`,
   );
 
-const CONFERENCE_TIME_ZONE = "US/Eastern";
+const CONFERENCE_TIME_ZONE = "US/Central";
 const presentationDetails = presentation && {
   talkStart: presentation.slot.time_start || presentation.session.time_start,
   talkEnd: presentation.slot.time_end || presentation.session.time_end,
@@ -247,7 +247,7 @@ const ogDesc =
   ogDescription(paper.abstract) ||
   ogDescription(
     [authorNames, venue].filter(Boolean).join(" — ") ||
-      "A paper presented at IEEE VIS 2026.",
+      "A paper presented at IEEE VIS 2027.",
   );
 
 const frontmatter = {
@@ -256,8 +256,8 @@ const frontmatter = {
   ogType: "article",
   ogImage: paper.social_image_url,
   ogImageAlt: paper.social_image_url
-    ? `First page of the IEEE VIS 2026 paper “${paper.title}”.`
-    : `Social card for the IEEE VIS 2026 paper “${paper.title}”.`,
+    ? `First page of the IEEE VIS 2027 paper “${paper.title}”.`
+    : `Social card for the IEEE VIS 2027 paper “${paper.title}”.`,
   active_nav: "Program",
   contact: "web@ieeevis.org",
   full_width: true,

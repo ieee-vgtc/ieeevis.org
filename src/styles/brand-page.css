@@ -6,20 +6,20 @@
 /* Brand tokens, mapped onto the site theme (src/styles/theme.css). Peach-50
    and ink aren't in the theme. */
 .brand-page {
-  --orange: var(--color-primary, #df6824);
-  --orange-800: var(--color-primary-800, #934e13);
-  --orange-700: var(--color-primary-700, #c4681a);
-  --orange-500: var(--color-primary-500, #f79b4d);
-  --orange-200: var(--color-primary-200, #f9b479);
-  --raspberry: var(--color-secondary, #bb4a72);
-  --raspberry-200: var(--color-secondary-200, #ed74b5);
-  /* Raspberry for small text on peach/peach-50, where the brand raspberry is
-     under 4.5:1. */
-  --raspberry-ink: #9e3a5f;
-  --brown: var(--color-accent, #693a19);
-  --peach: var(--color-accent-secondaryBackground, #f3dfcf);
-  --peach-50: #fbf3ec;
-  --ink: #3b352f;
+  --orange: var(--color-primary, #bf362d);
+  --orange-800: var(--color-primary-800, #862620);
+  --orange-700: var(--color-primary-700, #a52e27);
+  --orange-500: var(--color-primary-500, #d6655d);
+  --orange-200: var(--color-primary-200, #e9a29d);
+  --raspberry: var(--color-secondary, #23356d);
+  --raspberry-200: var(--color-secondary-200, #7bb4e2);
+  /* Navy for small text on the light-gray bands; kept as its own token so it
+     can diverge from the secondary color. */
+  --raspberry-ink: #23356d;
+  --brown: var(--color-accent, #23356d);
+  --peach: var(--color-accent-secondaryBackground, #f1f1f1);
+  --peach-50: #f8f8f8;
+  --ink: #2b2f3a;
   --gray-700: var(--color-gray-700, #616161);
   --white: #fff;
   --notch: 18px;
@@ -236,10 +236,10 @@
   margin-top: 24px;
 }
 .brand-page details {
-  border-top: 1px solid #e3cdb9;
+  border-top: 1px solid #d9d9d9;
 }
 .brand-page details:last-child {
-  border-bottom: 1px solid #e3cdb9;
+  border-bottom: 1px solid #d9d9d9;
 }
 .brand-page summary {
   cursor: pointer;

@@ -48,7 +48,7 @@ type When = { start: string; end: string; room: string; venue?: string };
 type Times = Record<string, When>;
 export type TimeIndex = { sessions: Times; papers: Times };
 
-const CONFERENCE_TIME_ZONE = "US/Eastern";
+const CONFERENCE_TIME_ZONE = "US/Central";
 const dateFormat = new Intl.DateTimeFormat("en-US", {
   timeZone: CONFERENCE_TIME_ZONE,
   weekday: "short",
@@ -65,7 +65,7 @@ const zoneFormat = new Intl.DateTimeFormat("en-US", {
   timeZoneName: "short",
 });
 
-/** "Mon, Nov 2 · 10:30 AM – 11:45 AM EST · Room 2", or null with no time. */
+/** "Mon, Nov 2 · 10:30 AM – 11:45 AM CST · Room 2", or null with no time. */
 function whenAndWhere(when: When | undefined): ReactNode {
   const start = when && new Date(when.start);
   if (!when || !start || Number.isNaN(start.getTime())) {
