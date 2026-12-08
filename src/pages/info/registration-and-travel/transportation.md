@@ -1,6 +1,6 @@
 ---
 title: Transportation
-description: "Getting around during IEEE VIS 2027, including public transit options between the conference venue and the rest of the city."
+description: "Getting around during IEEE VIS 2026, including public transit options between the conference venue and the rest of the city."
 layout: /src/layouts/PageLayout.astro
 active_nav: "Attend"
 contact: general_chair@ieeevis.org
@@ -18,7 +18,7 @@ When **picking up your conference badge**, you will be handed out a [Vienna Meet
 The Vienna Meeting Ticket enables participants to make unlimited use of all means of public transport in Vienna (_Kernzone Wien_) for the entire duration of the event.
 
 <p>
-  <img src="/year/2027/assets/venue-and-travel/wiener-linien-plan.png" />
+  <img src="/year/2026/assets/venue-and-travel/wiener-linien-plan.png" />
 </p>
 
 Unfortunately, because we are an event with less than 3,000 people, the regulations of the Wiener Linien do not allow to send you this ticket beforehand.

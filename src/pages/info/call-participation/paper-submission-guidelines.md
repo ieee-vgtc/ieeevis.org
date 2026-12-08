@@ -7,7 +7,7 @@ sidebar: call-for-participation
 contact: papers@ieeevis.org
 ---
 
-IEEE Vis follows the [area model](/year/2027/info/call-participation/area-model), and thus a paper for IEEE VIS should be submitted to one of six areas. Make sure that you carefully read both the descriptions for each of the six areas (see also the [area model FAQs](/year/2027/info/call-participation/area-model#frequently-asked-questions)) and the guidelines below before submitting your paper.
+IEEE Vis follows the [area model](/year/2026/info/call-participation/area-model), and thus a paper for IEEE VIS should be submitted to one of six areas. Make sure that you carefully read both the descriptions for each of the six areas (see also the [area model FAQs](/year/2026/info/call-participation/area-model#frequently-asked-questions)) and the guidelines below before submitting your paper.
 
 ## Contents
 
@@ -29,7 +29,7 @@ IEEE Vis follows the [area model](/year/2027/info/call-participation/area-model)
 - [Expectations for References](#expectations-for-references)
 - [Ethics Guidelines](#ethics-guidelines)
 - [Paper Submission Keywords](#paper-submission-keywords)
-- [New in 2027: Suggested Reviewers](#new-in-2027-suggested-reviewers)
+- [New in 2026: Suggested Reviewers](#new-in-2026-suggested-reviewers)
 
 ## Important Submission Requirements
 
@@ -42,11 +42,11 @@ IEEE Vis follows the [area model](/year/2027/info/call-participation/area-model)
 
 ## Submission System
 
-IEEE VIS uses the [Precision Conference System (PCS)](https://new.precisionconference.com/vgtc) to handle the submission and reviewing process. When submitting your manuscript, at the top of the PCS Submissions tab you should select ‘VGTC’ for the society, ‘VIS 2027’ for the conference/journal, and ‘VIS 2027 Full Papers’ for the track. Then, please make sure that you submit it to your intended area by choosing the appropriate area from the list of six areas. In the [area description page](/year/2027/info/call-participation/area-model), you can find information guiding you to choose an appropriate area along with example papers for each area.
+IEEE VIS uses the [Precision Conference System (PCS)](https://new.precisionconference.com/vgtc) to handle the submission and reviewing process. When submitting your manuscript, at the top of the PCS Submissions tab you should select ‘VGTC’ for the society, ‘VIS 2026’ for the conference/journal, and ‘VIS 2026 Full Papers’ for the track. Then, please make sure that you submit it to your intended area by choosing the appropriate area from the list of six areas. In the [area description page](/year/2026/info/call-participation/area-model), you can find information guiding you to choose an appropriate area along with example papers for each area.
 
 ## Formatting and Language Guidelines
 
-Papers must follow the [formatting guidelines for IEEE VIS _TVCG_ Journal submissions](https://tc.computer.org/vgtc/publications/journal). Note that **the template has changed in 2024 and continues to evolve** (latest update expected Dec. 2025 or Jan. 2027), see below for updates on page length. Papers should include full-color figures throughout and we encourage authors to showcase their work with annotated, well described, large, and detailed graphics. We also encourage the placement of a teaser image at the top of the very first page to showcase your work visually. IEEE VIS reviewers appreciate high-quality submissions with correct English spelling and grammar: non-native English speakers may wish to enlist an English language editing service.
+Papers must follow the [formatting guidelines for IEEE VIS _TVCG_ Journal submissions](https://tc.computer.org/vgtc/publications/journal). Note that **the template has changed in 2024 and continues to evolve** (latest update expected Dec. 2025 or Jan. 2026), see below for updates on page length. Papers should include full-color figures throughout and we encourage authors to showcase their work with annotated, well described, large, and detailed graphics. We also encourage the placement of a teaser image at the top of the very first page to showcase your work visually. IEEE VIS reviewers appreciate high-quality submissions with correct English spelling and grammar: non-native English speakers may wish to enlist an English language editing service.
 
 ## Anonymization
 
@@ -85,7 +85,7 @@ Self-plagiarism, which is verbatim copying of text from the authors’ own prior
 - **Thesis**: If the previous paper was a thesis or dissertation, and the student is an author/co-author of the work, the work should be cited and copying of text **is allowed**.
 - **Non-archival**: If the previous paper appears at a non-archival and lightly-reviewed or non-reviewed venue such as posters, alt.chi/alt.vis, or other non-archived workshops, and the author list is identical or mostly overlapping, the work should be cited and copying of text **is allowed**.
 - **Published**: If the previous paper has gone through peer review by an established publisher and is archived in the publisher’s digital library, copying of text **is not allowed**.
-- **Extended**: If the previous paper is a substantially extended paper from previous archivally (or semi-archivally) published submission (e.g. short paper from VIS or EuroVis), with identical or mostly overlapping author list, the work should be cited and copying of text **is allowed in this special case** (for details see Sections 8.1.7.F and 8.2.4.G.2 of the [IEEE publications manual](https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf)). [See Short Papers CFP guidance](/year/2027/info/call-participation/shortpapers) for more details.
+- **Extended**: If the previous paper is a substantially extended paper from previous archivally (or semi-archivally) published submission (e.g. short paper from VIS or EuroVis), with identical or mostly overlapping author list, the work should be cited and copying of text **is allowed in this special case** (for details see Sections 8.1.7.F and 8.2.4.G.2 of the [IEEE publications manual](https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf)). [See Short Papers CFP guidance](/year/2026/info/call-participation/shortpapers) for more details.
 
 ## Review Process
 
@@ -99,7 +99,7 @@ Starting with VIS 2025, we introduced a "junior reviewer" program, where primary
 
 Junior reviews will appear in your regular list of reviews at the end of the first (and second) round of reviewing. However, they will be carefully marked with their expertise set as "junior". The primary's summary review will discuss whether and how the final review outcome incorporated the junior review.
 
-For more details on the IEEE VIS Junior Reviewer program, see this [guide](/year/2027/info/call-participation/junior-reviewer-guide).
+For more details on the IEEE VIS Junior Reviewer program, see this [guide](/year/2026/info/call-participation/junior-reviewer-guide).
 
 ## Page Length Restrictions
 
@@ -120,9 +120,9 @@ We encourage the use of digital video to enhance a submission, particularly if p
 
 While most reviewers will take supplemental material into account when conducting their reviews, the authors should ensure that their submission will stand on its own even without the supplemental material.
 
-**Continuing in 2027**: The supplemental material fields for your submission in PCS will remain editable until midnight AoE on April 7. The purpose is to give authors additional time to prepare high-quality, comprehensive, and transparent supplemental materials. This **includes** any video figures submitted with your paper.
+**Continuing in 2026**: The supplemental material fields for your submission in PCS will remain editable until midnight AoE on April 7. The purpose is to give authors additional time to prepare high-quality, comprehensive, and transparent supplemental materials. This **includes** any video figures submitted with your paper.
 
-**New for 2027**: To allow authors to make active use of appendices in their work (e.g., by cross-linking them from the main text), as well as to make the job of reviewers easier in accessing these appendices, we allow the main paper upload to include the appendices (but this is not a requirement). Naturally, the deadline of the main paper upload remains at midnight AoE on March 31. And this does not limit your ability to add further additional material between March 31 and April 7.
+**New for 2026**: To allow authors to make active use of appendices in their work (e.g., by cross-linking them from the main text), as well as to make the job of reviewers easier in accessing these appendices, we allow the main paper upload to include the appendices (but this is not a requirement). Naturally, the deadline of the main paper upload remains at midnight AoE on March 31. And this does not limit your ability to add further additional material between March 31 and April 7.
 
 Note that there is **no** requirement that authors use the extra week for supplemental material. You may finalize your supplemental material in time for the regular March 31 deadline.
 
@@ -150,7 +150,7 @@ Each full paper accepted at IEEE VIS will be required to be presented by one of 
 
 ## Opt-in Publishing of Anonymized Reviews
 
-Continuing in 2027, VIS allows authors of accepted papers to opt-in to having the anonymized reviews for their papers published in an OSF repository as supplemental material. The purpose of this initiative is to increase the transparency into the IEEE VIS publication process.
+Continuing in 2026, VIS allows authors of accepted papers to opt-in to having the anonymized reviews for their papers published in an OSF repository as supplemental material. The purpose of this initiative is to increase the transparency into the IEEE VIS publication process.
 
 In practice, during final submission of the camera-ready version of your accepted paper, you will have to check a box in the submission form to allow reviews to be collected and published with your paper. Only papers for which authors agree and all reviewers explicitly agree to having their review published can be included. It is possible that one or more reviewers will disagree even if you as an author have opted in. The VIS papers chairs have no mechanism to enforce acceptance; this by necessity requires consent by all parties.
 
@@ -172,12 +172,12 @@ In addition, we **expect that authors provide a hyperlinked DOI** for each entry
 
 ## Ethics Guidelines
 
-IEEE VIS adheres to the [VGTC ethics guidelines for reviewers](http://tc.computer.org/vgtc/conferences/ethics-guidelines) and has established a [Code of Conduct](/year/2027/info/inclusion/code-of-conduct). In all aspects of the paper handling process, any possible violation of these guidelines is taken seriously and may be reported to the APCs/OPCs for further handling within the VIS organization. Special attention is paid to the identification and reporting of plagiarism and possibly unethical paper content is monitored carefully in the reviewing process, also. We assume a zero tolerance policy regarding harassment situations as outlined in the Code of Conduct, should any such situation occur in the paper handling process. Investigation and processing of reported cases may lead to an escalation to the IEEE level.
+IEEE VIS adheres to the [VGTC ethics guidelines for reviewers](http://tc.computer.org/vgtc/conferences/ethics-guidelines) and has established a [Code of Conduct](/year/2026/info/inclusion/code-of-conduct). In all aspects of the paper handling process, any possible violation of these guidelines is taken seriously and may be reported to the APCs/OPCs for further handling within the VIS organization. Special attention is paid to the identification and reporting of plagiarism and possibly unethical paper content is monitored carefully in the reviewing process, also. We assume a zero tolerance policy regarding harassment situations as outlined in the Code of Conduct, should any such situation occur in the paper handling process. Investigation and processing of reported cases may lead to an escalation to the IEEE level.
 
 ## Paper Submission Keywords
 
 Authors are expected to select appropriate keywords for submitted papers. These keywords are specified when submitting via PCS. Please see the [VIS Paper Submission Keywords](../paper-keywords) for descriptions of the keywords, sample papers, and history of how the keywords are selected.
 
-## New in 2027: Suggested Reviewers
+## New in 2026: Suggested Reviewers
 
-As a new option in 2027, we allow authors to suggest external reviewers for their submission. On the submission form they can optionally enter the contact information for 1–3 people who they believe would be competent to review their work. For each suggested reviewer, please enter the person’s name, their e-mail address, their academic website, and a reason why they would be a competent reviewer. Please note that none of these reviewers can be in conflict with you and you **MUST NOT** contact or talk to any of the suggested reviewers about your submission. Please also note that members of the VIS [IPC](/year/2027/info/committees/program-committees) or [Area Papers Chairs or Overall Papers Chairs](/year/2027/info/committees/conference-committee) cannot serve as external reviewers for a VIS submission. If the authors choose to provide such suggestions, the secondary reviewer **MAY** consider these suggestions, but is **NOT BOUND** by them.
+As a new option in 2026, we allow authors to suggest external reviewers for their submission. On the submission form they can optionally enter the contact information for 1–3 people who they believe would be competent to review their work. For each suggested reviewer, please enter the person’s name, their e-mail address, their academic website, and a reason why they would be a competent reviewer. Please note that none of these reviewers can be in conflict with you and you **MUST NOT** contact or talk to any of the suggested reviewers about your submission. Please also note that members of the VIS [IPC](/year/2026/info/committees/program-committees) or [Area Papers Chairs or Overall Papers Chairs](/year/2026/info/committees/conference-committee) cannot serve as external reviewers for a VIS submission. If the authors choose to provide such suggestions, the secondary reviewer **MAY** consider these suggestions, but is **NOT BOUND** by them.

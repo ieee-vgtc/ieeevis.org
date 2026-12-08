@@ -12,7 +12,7 @@ The Visualization Steering Committee (VSC) is responsible for selecting future I
 
 We are looking to hold IEEE VIS in well-connected cities around the world that can provide the facilities and backdrop for an excellent conference.
 
-Former General Chairs describe the role, offering some experience of [**Being General Chair of IEEE VIS**](/year/2027/governance/generalChairs) to inspire others to lead our community into the VIS future.
+Former General Chairs describe the role, offering some experience of [**Being General Chair of IEEE VIS**](/year/2026/governance/generalChairs) to inspire others to lead our community into the VIS future.
 
 ## **Process**
 
@@ -41,7 +41,7 @@ IEEE will provide support in assessing venues, negotiating contracts, identifyin
 ## **Expectations**
 
 - The role of General Chairs may be fulfilled by an individual or a small team of up to three people who work closely together with clearly defined responsibilities.
-- The conference will be run by the General Chairs in partnership with the Visualization Steering Committee in accordance with the roles and responsibilities described in the [**IEEE VIS Charter**](/year/2027/governance/vis-governance-structure).
+- The conference will be run by the General Chairs in partnership with the Visualization Steering Committee in accordance with the roles and responsibilities described in the [**IEEE VIS Charter**](/year/2026/governance/vis-governance-structure).
 - Dates should generally fall within the mid-October to early-November timeframe.
 - The VSC may retain flexibility regarding the conference year in order to support geographic diversity, venue availability, and the long-term interests of the conference.
 - If you have questions about the process or would like to discuss a potential bid, please contact the VSC at [vsc@ieeevis.org](mailto:vsc@ieeevis.org).

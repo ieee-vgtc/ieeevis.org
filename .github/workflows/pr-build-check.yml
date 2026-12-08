@@ -6,7 +6,7 @@ on:
   pull_request:
     types: [opened, synchronize, reopened]
   push:
-    branches: [vis2027]
+    branches: [vis2026]
 
 jobs:
   build:

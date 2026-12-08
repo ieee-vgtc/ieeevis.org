@@ -1,8 +1,8 @@
-# - heading: "Connect"
-#   links:
-#     - text: "Vis Buddies"
-#       url: "/year/2027/info/community/vis-buddies/"
-#     - text: "Meetups"
-#       url: "/year/2027/info/call-participation/meetups/"
-#     - text: "Job Fair"
-#       url: "/year/2027/info/community/jobs/"
+- heading: "Connect"
+  links:
+    - text: "Vis Buddies"
+      url: "/year/2026/info/community/vis-buddies/"
+    - text: "Meetups"
+      url: "/year/2026/info/call-participation/meetups/"
+    - text: "Job Fair"
+      url: "/year/2026/info/community/jobs/"

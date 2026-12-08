@@ -73,7 +73,7 @@ export function buildClientMetadata(
 ): OAuthClientMetadataInput {
   return {
     client_id: `${origin}${base}${METADATA_PATH}`,
-    client_name: "IEEE VIS 2027",
+    client_name: "IEEE VIS 2026",
     client_uri: `${origin}${base}/`,
     redirect_uris: [`${origin}${base}${CALLBACK_PATH}`],
     scope: OAUTH_SCOPE,

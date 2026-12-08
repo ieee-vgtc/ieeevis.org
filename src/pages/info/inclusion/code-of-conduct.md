@@ -24,15 +24,15 @@ IEEE VIS reserves the right to take appropriate action to foster an inclusive an
 
 Please contact [ombuds@ieeevis.org](mailto:ombuds@ieeevis.org) if you experience, observe, or have knowledge of behavior in violation of the Code of Conduct. Our [reporting process document](../coc-reporting-process) describes how the Ombuds team will respond.
 
-The ombuds team for VIS 2027 is:
+The ombuds team for VIS 2026 is:
 
 <center>
 <table style="text-align: center;">
   <tbody>
     <tr style="border-bottom: 0px;">
-      <td style="padding: 3px; width: 33%;"><img src="/year/2027/assets/ombuds/theisel.jpeg" alt="ombud Theisel" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
-      <td style="padding: 3px; width: 33%;"><img src="/year/2027/assets/ombuds/meyer.jpeg" alt="ombud Meyer" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
-      <td style="padding: 3px; width: 33%;"><img src="/year/2027/assets/ombuds/wall.jpg" alt="ombud Wall" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
+      <td style="padding: 3px; width: 33%;"><img src="/year/2026/assets/ombuds/theisel.jpeg" alt="ombud Theisel" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
+      <td style="padding: 3px; width: 33%;"><img src="/year/2026/assets/ombuds/meyer.jpeg" alt="ombud Meyer" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
+      <td style="padding: 3px; width: 33%;"><img src="/year/2026/assets/ombuds/wall.jpg" alt="ombud Wall" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
     </tr>
     <tr>
       <td style="padding: 3px; width: 33%;">Holger Theisel</td>
@@ -40,9 +40,9 @@ The ombuds team for VIS 2027 is:
       <td style="padding: 3px; width: 33%;">Emily Wall</td>
     </tr>
     <tr style="border-bottom: 0px;">
-      <td style="padding: 3px; width: 33%;"><img src="/year/2027/assets/ombuds/ottley.jpg" alt="ombud Ottley" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
-      <td style="padding: 3px; width: 33%;"><img src="/year/2027/assets/ombuds/bezerianos.jpeg" alt="ombud Bezerianos" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
-      <td style="padding: 3px; width: 33%;"><img src="/year/2027/assets/ombuds/zhang.jpeg" alt="ombud Zhang" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
+      <td style="padding: 3px; width: 33%;"><img src="/year/2026/assets/ombuds/ottley.jpg" alt="ombud Ottley" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
+      <td style="padding: 3px; width: 33%;"><img src="/year/2026/assets/ombuds/bezerianos.jpeg" alt="ombud Bezerianos" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
+      <td style="padding: 3px; width: 33%;"><img src="/year/2026/assets/ombuds/zhang.jpeg" alt="ombud Zhang" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/></td>
     </tr>
     <tr>
       <td style="padding: 3px; width: 33%;">Alvitta Ottley</td>
@@ -59,7 +59,7 @@ Please contact [inclusivity@ieeevis.org](mailto:inclusivity@ieeevis.org) with an
 
 You can also report conduct issues directly the IEEE CS Committee to Assist in Reporting Ethics & Conduct Violations (CS Assist) or the IEEE Ethics Reporting Line.
 
-<img src="/year/2027/assets/ombuds/ieee-coc-assist.gif" alt="QR code for IEEE assist site" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/>
+<img src="/year/2026/assets/ombuds/ieee-coc-assist.gif" alt="QR code for IEEE assist site" style="width: 100%; max-width: 200px; aspect-ratio: 1 / 1; object-fit: cover; object-position: top center;"/>
 
 **CS Assist committee**: assist@computer.org  
 **IEEE Ethics Reporting Line**: www.ieee-ethics-reporting.org  

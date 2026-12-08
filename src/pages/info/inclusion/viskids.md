@@ -1,29 +1,29 @@
 ---
-title: VIS 2027 Childcare Room
+title: VIS 2026 Childcare Room
 description: "The VISKids room at IEEE VIS  offers daycare, play, and space for nursing, plus activities open to all families attending the conference."
 layout: /src/layouts/PageLayout.astro
 active_nav: "Attend"
 contact: viskids@ieeevis.org
 ---
 
-The IEEE VIS conference is excited to support our VISKids and young families! This year, VISKids will be organizing activities at the main conference location in Chicago and will have a meeting room at the site (Defender, Floor 7 of the Westin).
+The IEEE VIS conference is excited to support our VISKids and young families! This year, VISKids will be organizing activities at the main conference location in Boston and will have a meeting room at the site (Defender, Floor 7 of the Westin).
 The activities and the room are _open to everyone,_ not just awardees of the child care grant program.
 
 ## VISKids Child Care Grants
 
 Grants of up to $500 per family are available for VIS attendees who are bringing small children to the conference or who incur extra expenses in leaving their children at home. The grants will be given as a reimbursement for expenses but attendees are responsible for making their own arrangements for child care. If requests exceed available funding, or if additional funding becomes available, preference will be given to students and early career attendees who are presenting at the conference.
 
-<!-- See the dedicated page for [child care grants](/year/2027/info/inclusion/viskids-child-care-grants) for details. -->
+See the dedicated page for [child care grants](/year/2026/info/inclusion/viskids-child-care-grants) for details.
 
 ## VISKids Room
 
 Throughout the duration of the conference, VISKids will have a room for provided daycare, play, and personal considerations (e.g., nursing). Kids are very welcome and encouraged to come hang-out!
 
-The room is Defender, on Floor 7 of the Westin Copley Place.
+The room is Defender, on Floor 7 of the Westin Copley Place. See it on the [venue map](/year/2026/venue/?day=wed&floor=7&room=defender#map).
 
 ### VISKids Hello
 
-Prior to the conference, we will give you the opportunity to connect with other VISKids parents to meet and greet and share plans for adventures in Chicago.
+Prior to the conference, we will give you the opportunity to connect with other VISKids parents to meet and greet and share plans for adventures in Boston.
 
 ### Donate Toys to VISKids Room
 
@@ -70,8 +70,8 @@ Grants of up to $750 per family are available for VIS attendees who incur extra 
 ### Application and deadline
 
 * [Application Form](https://forms.gle/AGNLLFfF6YwawRZ98)
-* ~~Priority Deadline: August 28, 2027~~
-* ~~Priority Notification: August 31, 2027~~
+* ~~Priority Deadline: August 28, 2026~~
+* ~~Priority Notification: August 31, 2026~~
 * After the priority deadline decisions will be made on a rolling basis until funds run out.
 
 

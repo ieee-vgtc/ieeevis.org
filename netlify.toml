@@ -3,14 +3,14 @@
   # output: "server" (needed for the Auth0 callback) Astro no longer emits
   # it, and unmatched routes are served by the SSR function instead, so the
   # copy is best-effort rather than a hard requirement.
-  command = "npm run getData && npm run build && rm -rf netlify-dist && mkdir -p netlify-dist/year/2027 && cp -a dist/. netlify-dist/year/2027/ && (cp -a dist/404.html netlify-dist/404.html || true)"
+  command = "npm run getData && npm run build && rm -rf netlify-dist && mkdir -p netlify-dist/year/2026 && cp -a dist/. netlify-dist/year/2026/ && (cp -a dist/404.html netlify-dist/404.html || true)"
   publish = "netlify-dist"
 
 [build.environment]
-  BASE_PATH = "/year/2027"
+  BASE_PATH = "/year/2026"
   SITE = "https://ieeevis.org"
 
 [[redirects]]
   from = "/"
-  to = "/year/2027/welcome/"
+  to = "/year/2026/welcome/"
   status = 302

@@ -9,7 +9,7 @@ active_nav: "Program"
 
 Details TBD.
 
-<!-- The VIS 2027 **Vis Arts Program** exhibition will take place outside the convention center.
+<!-- The VIS 2026 **Vis Arts Program** exhibition will take place outside the convention center.
 
 ## Location
 

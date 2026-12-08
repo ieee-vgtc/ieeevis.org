@@ -18,7 +18,7 @@ import {
   secondaryButtonStyle,
 } from "./styles";
 
-const DISMISSED_KEY = "vis2027:bsky-handle-prompt-dismissed";
+const DISMISSED_KEY = "vis2026:bsky-handle-prompt-dismissed";
 
 function isDismissed(handle: string): boolean {
   try {

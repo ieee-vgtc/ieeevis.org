@@ -31,7 +31,7 @@ export function formatRelativeTime(dateString?: string | null): string {
   return "now";
 }
 
-/** "Sat, Nov 10, 09:00 CST" in the reader's own timezone. */
+/** "Sat, Nov 10, 09:00 EST" in the reader's own timezone. */
 export function formatOpensAt(opensAt?: string | null): string {
   if (!opensAt) {
     return "";

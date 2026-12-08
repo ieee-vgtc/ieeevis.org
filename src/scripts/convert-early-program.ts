@@ -37,7 +37,7 @@ const INVITED_TALK_PAGES: Record<string, string> = {
   VISions: "src/pages/info/invited-speakers/visions.md",
 };
 const OUT_DIR = "src/data/program_test";
-const YEAR_URL = "https://ieeevis.org/year/2027";
+const YEAR_URL = "https://ieeevis.org/year/2026";
 const CREATED_AT = new Date().toISOString();
 
 // The export's block timestamps are wrong: "tues" is dated Nov 9 (the Monday)
@@ -419,7 +419,7 @@ function loadWorkshopSchedule() {
     }
     const workshop = line.match(/^\*\*\[Workshop\]\*\*\s*(.*?)\s*<br\s*\/?>/);
     if (workshop && block) {
-      // Names link to their session: "[BELIV: …](/year/2027/program/…)".
+      // Names link to their session: "[BELIV: …](/year/2026/program/…)".
       const name = workshop[1].replace(/\[([^\]]*)\]\([^)]*\)/g, "$1");
       entries.push({ name, ...block });
     }

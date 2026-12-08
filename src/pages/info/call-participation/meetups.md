@@ -11,7 +11,7 @@ Do you want to meet people who share the same interests as you, discuss a topic 
 
 ### What is a meetup?
 
-Meetups are an excellent forum to discuss a wide range of topics related to visualization. For example, if you are an experienced researcher or practitioner, consider submitting a proposal to share your knowledge in an informal setting with conference participants. Meetups welcome cross-disciplinary proposals and proposals that are devoted to particular discipline methods. For example, some recent meetups have included opportunities to discuss topics related to sonification for augmenting visualization, machine learning for big data, inclusion and diversity in visualization research, work-life balance topics, the connection between art and science, and deceptive visualizations. VIS2027 is eager to expand its meetup sessions and will consider proposals given technology resources and time availability. All meetups are public and open to everyone.
+Meetups are an excellent forum to discuss a wide range of topics related to visualization. For example, if you are an experienced researcher or practitioner, consider submitting a proposal to share your knowledge in an informal setting with conference participants. Meetups welcome cross-disciplinary proposals and proposals that are devoted to particular discipline methods. For example, some recent meetups have included opportunities to discuss topics related to sonification for augmenting visualization, machine learning for big data, inclusion and diversity in visualization research, work-life balance topics, the connection between art and science, and deceptive visualizations. VIS2026 is eager to expand its meetup sessions and will consider proposals given technology resources and time availability. All meetups are public and open to everyone.
 
 ### What do you get?
 
@@ -36,24 +36,24 @@ Submissions will be considered subject to time and technology resources availabi
 
 | **Event**        | Date                   |
 | ---------------- | ---------------------- |
-| Early Submission | **September 1, 2027**  |
-| Notification     | **September 30, 2027** |
+| Early Submission | **September 1, 2026**  |
+| Notification     | **September 30, 2026** |
 
 Rolling submission: Submissions after the early submission deadline will be considered subject to timeslot availability. Later submissions will be processed and notified within a couple of days.
 
 | **Event**          | Date                                             |
 | ------------------ | ------------------------------------------------ |
-| Rolling Submission | **From September 2, 2027 to September 25, 2027** |
+| Rolling Submission | **From September 2, 2026 to September 25, 2026** |
 | Notification       | **Within a few days**                            |
 
 ---
 
 ### Contact
 
-For more information, contact IEEE VIS 2027 Community/Meetups/Elections Chairs:
+For more information, contact IEEE VIS 2026 Community/Meetups/Elections Chairs:
 
+- Kyle Hall, _Temple University_
 - Lijie Yao, _Xi’an Jiaotong-Liverpool University_
 - Carmen Hull, _Northeastern University_
-- Takanori Fujiwara, _University of Arizona_
 
 email: [community@ieeevis.org](mailto:community@ieeevis.org)

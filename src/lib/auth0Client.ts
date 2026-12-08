@@ -32,7 +32,7 @@
  *   of type "Single Page Application" (not the old "Regular Web
  *   Application"; that type expects a client secret this flow never sends).
  *   PUBLIC_AUTH0_CONNECTION — optional; set to skip Auth0's connection
- *   picker and go straight to one connection (`vis27-attendees` in 2027).
+ *   picker and go straight to one connection (`vis26-attendees` in 2026).
  * None of these are secret — they identify the client, the way a public key
  * does, and are visible in any browser's network tab regardless.
  *

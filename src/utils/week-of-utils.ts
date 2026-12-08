@@ -11,8 +11,8 @@ export const palette = {
   brown: "#9d755d",
   gray: "#bab0ac",
   // conference branding colors
-  visRed: "#BF362D",
-  visBlue: "#7BB4E2",
+  visBrown: "#693a19",
+  visOrange: "#f79b4d",
 };
 
 // Each event type shown in the program gets a palette color, so filters and
@@ -25,21 +25,21 @@ export const typeColors: Record<string, string> = {
   "cg&a": palette.yellow,
   poster: palette.purple,
   panel: palette.purple,
-  cluster: palette.visBlue,
+  cluster: palette.visOrange,
   visap: palette.red,
 
   // Plenary & community
-  plenary: palette.visRed,
+  plenary: palette.visBrown,
   governance: palette.gray,
   "invite-only": palette.gray,
-  vis: palette.visBlue,
-  conference: palette.visBlue,
-  keynote: palette.visBlue,
-  "invited-talk": palette.visBlue,
-  invited: palette.visBlue,
-  capstone: palette.visBlue,
-  supporter: palette.visBlue,
-  industry: palette.visBlue,
+  vis: palette.visOrange,
+  conference: palette.visOrange,
+  keynote: palette.visOrange,
+  "invited-talk": palette.visOrange,
+  invited: palette.visOrange,
+  capstone: palette.visOrange,
+  supporter: palette.visOrange,
+  industry: palette.visOrange,
 
   // Co-located events
   workshop: palette.brown,

@@ -1,6 +1,6 @@
 ---
 title: Posters - Call for Participation
-description: "Call for participation in the IEEE VIS 2027 Poster Program, welcoming emerging ideas, work in progress, and applications of visualization."
+description: "Call for participation in the IEEE VIS 2026 Poster Program, welcoming emerging ideas, work in progress, and applications of visualization."
 layout: /src/layouts/PageLayout.astro
 contact: posters@ieeevis.org
 active_nav: "Contribute"
@@ -9,7 +9,7 @@ sidebar: call-for-participation
 
 # IEEE VIS Posters
 
-The IEEE VIS 2027 Poster Program (Chicago, IL, Nov 7-12) welcomes contributions that showcase emerging ideas, work in progress, follow-up or extended studies, practical applications, and evaluations of existing visualization techniques.
+The IEEE VIS 2026 Poster Program (Boston, MA, Nov 9-13) welcomes contributions that showcase emerging ideas, work in progress, follow-up or extended studies, practical applications, and evaluations of existing visualization techniques.
 
 Examples of appropriate visualization work include, but are not limited to
 
@@ -32,15 +32,15 @@ Poster authors **must submit**
 - **a two-page (including references) poster submission summary** of their work in the VGTC conference two-column format, using the poster format in line with the IEEE VIS Posters’ formatting guidelines. Summaries should include a concise description of the idea, the results or findings, supporting imagery and figures, and a discussion of the implications of the work to the selected domain. Full literature searches are not expected, although relevant citations should be included.
 - a **poster design draft** meant for final presentation at the conference. The submission draft will not be part of the assessment criteria but is required to give authors feedback on the poster design. To help with the design of posters, please refer to these IEEE VIS Poster [Design Guidelines](#poster-design--evaluation-guidelines), which will also be shared with the poster reviewers to give appropriate feedback.
 
-All IEEE VIS poster submissions should be made through a single submission category on [PCS](https://new.precisionconference.com) - IEEE VIS Poster. After logging into PCS, start your submission by selecting “VGTC > VIS 2027 > VIS Posters 2027” and then selecting a respective IEEE VIS Area.
+All IEEE VIS poster submissions should be made through a single submission category on [PCS](https://new.precisionconference.com) - IEEE VIS Poster. After logging into PCS, start your submission by selecting “VGTC > VIS 2026 > VIS Posters 2026” and then selecting a respective IEEE VIS Area.
 
 ## IMPORTANT DATES
 
 All **deadlines are at 11:59pm (23:59) AoE** Anywhere on Earth (AoE).
 
-- Submission Deadline: Wednesday, **June 24**, 2027 (AoE)
-- Notification of Acceptance: Friday, **July 24**, 2027
-- Final Submission of Camera Ready Summaries and Poster PDF: Friday, **August 21**, 2027 (AoE)
+- Submission Deadline: Wednesday, **June 24**, 2026 (AoE)
+- Notification of Acceptance: Friday, **July 24**, 2026
+- Final Submission of Camera Ready Summaries and Poster PDF: Friday, **August 21**, 2026 (AoE)
 
 ## POSTER DESIGN AND PRINTING
 
@@ -175,6 +175,7 @@ Authors are encouraged to give their poster a distinctive visual identity that:
 
 Email: [posters@ieeevis.org](mailto:posters@ieeevis.org)
 
-- Talha bin Masood, Linköping University
-- Dylan Cashman, Brandeis University
-- Nam Wook Kim, Boston College
+- Lingyun Yu, Xi’an Jiaotong-Liverpool University
+- Narges Mahyar, City St George’s, University of London
+- Thomas Höllt, Delft University of Technology
+- Benjamin Bach, Inria

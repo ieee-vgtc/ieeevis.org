@@ -18,14 +18,14 @@ import pkg from "./package.json" with { type: "json" };
 
 // https://astro.build/config
 export default defineConfig({
-  base: process.env.BASE_PATH || "/year/2027", //this can be accessed in tsx and astro as import.meta.env.BASE_URL
+  base: process.env.BASE_PATH || "/year/2026", //this can be accessed in tsx and astro as import.meta.env.BASE_URL
   // Attendee sign-in happens entirely client-side (src/lib/auth0Client.ts),
   // and everything that must trust the attendee's identity goes to bsky-api
   // (src/lib/bskyApi.ts), so every page is prerendered and the S3 deploys,
   // which serve static files only, get the whole site.
   output: "static",
   redirects: {
-    "/program/papers": "/year/2027/program/content",
+    "/program/papers": "/year/2026/program/content",
   },
   // The app never touches Astro.session; without this, @astrojs/netlify silently
   // defaults to a Netlify Blobs-backed session store on every build. Set

@@ -6,7 +6,7 @@ type HeadProps = {
    * Social-card image for og:image / twitter:image. May be an absolute
    * https URL (e.g. a per-paper teaser) or a site-relative path; either way
    * it is resolved to an absolute URL below. Defaults to the branded raster
-   * VIS 2027 card. Should be a raster (PNG/JPG) — social scrapers, Bluesky
+   * VIS 2026 card. Should be a raster (PNG/JPG) — social scrapers, Bluesky
    * included, do not reliably render SVG.
    */
   image?: string;
@@ -16,21 +16,21 @@ type HeadProps = {
 };
 
 /** Default branded 1200x630 raster social card used when a page sets none. */
-const DEFAULT_OG_IMAGE = "/assets/vis2027_social_card.png";
+const DEFAULT_OG_IMAGE = "/assets/vis2026_social_card.png";
 
 export default function Head({
-  description = "Welcome to IEEE VIS 2027, the premier forum for advances in visualization and visual analytics.",
+  description = "Welcome to IEEE VIS 2026, the premier forum for advances in visualization and visual analytics.",
   title,
   url,
   image = DEFAULT_OG_IMAGE,
-  imageAlt = "IEEE VIS 2027 — the premier forum for visualization and visual analytics.",
+  imageAlt = "IEEE VIS 2026 — the premier forum for visualization and visual analytics.",
   type = "website",
 }: HeadProps) {
   let fullTitle: string;
   if (title) {
-    fullTitle = title + " | IEEE VIS 2027";
+    fullTitle = title + " | IEEE VIS 2026";
   } else {
-    fullTitle = "Welcome to IEEE VIS 2027";
+    fullTitle = "Welcome to IEEE VIS 2026";
   }
 
   // Resolve the social image to an absolute URL. Absolute https URLs (e.g. a
@@ -63,7 +63,7 @@ export default function Head({
       <meta property="og:image:width" content="1200"></meta>
       <meta property="og:image:height" content="630"></meta>
       <meta property="og:image:alt" content={imageAlt}></meta>
-      <meta property="og:site_name" content="IEEE VIS 2027"></meta>
+      <meta property="og:site_name" content="IEEE VIS 2026"></meta>
 
       {/* Twitter */}
       <meta name="twitter:card" content="summary_large_image"></meta>
@@ -76,7 +76,7 @@ export default function Head({
       <link
         rel="icon"
         type="image/svg+xml"
-        href={`${import.meta.env.BASE_URL}/assets/vis2027_icon.svg`}
+        href={`${import.meta.env.BASE_URL}/assets/vis2026_icon.svg`}
       />
 
       <link

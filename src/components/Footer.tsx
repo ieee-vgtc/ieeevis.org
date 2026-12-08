@@ -61,8 +61,8 @@ export default function Footer({
             <div>
               <a href="/">
                 <img
-                  src={`${import.meta.env.BASE_URL}/assets/vis2027_logo_white.svg`}
-                  alt="VIS 2027"
+                  src={`${import.meta.env.BASE_URL}/assets/vis2026_logo_white.svg`}
+                  alt="VIS 2026"
                   width="150"
                 />
               </a>

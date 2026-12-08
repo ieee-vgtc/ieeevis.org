@@ -1,5 +1,5 @@
 ---
-title: VSC Candidates - VIS 2027 Elections
+title: VSC Candidates - VIS 2026 Elections
 description: "Bios and campaign statements from the candidates standing for election to the IEEE VIS Steering Committee (VSC) in 2026."
 layout: /src/layouts/PageLayout.astro
 contact: elections@ieeevis.org
@@ -10,7 +10,7 @@ active_nav: "Organization & History"
 
 The VIS Steering Committee (VSC) provides scientific and organizational oversight of IEEE VIS. It is the highest level committee at IEEE VIS and develops long term strategy and policy, appoints scientific content chairs, manages relationships with journals, ratifies specified VEC appointments and decisions, and oversees the evolution of the area model that defines the conference.
 
-The VSC provides oversight and planning for the VIS conference as described in the [VIS Charter](/year/2027/governance/vis-governance-structure).
+The VSC provides oversight and planning for the VIS conference as described in the [VIS Charter](/year/2026/governance/vis-governance-structure).
 
 The 2026 candidates for the VSC are:
 

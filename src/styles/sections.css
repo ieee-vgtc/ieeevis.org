@@ -44,7 +44,7 @@
     bottom: -64px;
     /* Fixes a 1px gap in Chrome */
     clip-path: polygon(100% 0, 100% 100%, 65px 100%, 0 0);
-    background-image: url("/year/2027/assets/theme/decorative_line_left.svg");
+    background-image: url("/year/2026/assets/theme/decorative_line_left.svg");
     background-repeat: no-repeat;
     background-position: 80px 20px;
   }
@@ -58,7 +58,7 @@
 }
 
 .section__content-wrapper--decorative {
-  background-image: url("/year/2027/assets/theme/decorative_line_right.svg");
+  background-image: url("/year/2026/assets/theme/decorative_line_right.svg");
   background-repeat: no-repeat;
   background-position: right top 50px;
 }
@@ -151,10 +151,10 @@
   line-height: 1.15;
 }
 
-/* Navy text on white is 11.9:1. */
+/* Raspberry text on white is 6.5:1. */
 .callout-banner .button {
   @apply bg-white mt-2 text-base;
-  color: #23356d;
+  color: #9e3a5f;
 }
 
 .callout-banner .button:hover {

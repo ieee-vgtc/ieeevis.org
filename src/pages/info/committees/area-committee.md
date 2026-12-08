@@ -8,11 +8,11 @@ active_nav: "Organization & History"
 
 The Area Curation Committee produces an executive summary of analysis of the areas and keywords used by conference submissions. The executive summary for the previous year's submissions, and recent years, is available in the links below.
 
-- [2025 VIS Area Curation Committee Executive Summary](/year/2027/governance/acc-summary-2025.html)
-- [2024 VIS Area Curation Committee Executive Summary](/year/2027/governance/acc-summary-2024.html)
-- [2023 VIS Area Curation Committee Executive Summary](/year/2027/governance/acc-summary-2023.html)
-- [2022 VIS Area Curation Committee Executive Summary](/year/2027/governance/acc-summary-2022.html)
-- [2021 VIS Area Curation Committee Executive Summary](/year/2027/governance/acc-summary-2021.html)
+- [2025 VIS Area Curation Committee Executive Summary](/year/2026/governance/acc-summary-2025.html)
+- [2024 VIS Area Curation Committee Executive Summary](/year/2026/governance/acc-summary-2024.html)
+- [2023 VIS Area Curation Committee Executive Summary](/year/2026/governance/acc-summary-2023.html)
+- [2022 VIS Area Curation Committee Executive Summary](/year/2026/governance/acc-summary-2022.html)
+- [2021 VIS Area Curation Committee Executive Summary](/year/2026/governance/acc-summary-2021.html)
 
 | **Name**                      | **Affiliation**                 |
 | ----------------------------- | ------------------------------- |
