@@ -74,4 +74,19 @@ jobs:
             aws cloudfront create-invalidation --distribution-id "$CLOUDFRONT_DISTRIBUTION_ID" --paths "/" "/index.html"
           fi
 
+      - name: Probe which paths CloudFront serves from this bucket
+        run: |
+          B=s3://${{ secrets.AWS_S3_BUCKET_STAGING }}
+          for Y in 2026 2027; do
+            echo "probe $Y" | aws s3 cp - $B/year/$Y/_probe.txt --content-type text/plain
+          done
+          aws cloudfront create-invalidation --distribution-id "$CLOUDFRONT_DISTRIBUTION_ID" --paths "/year/2026/_probe.txt" "/year/2027/_probe.txt" >/dev/null || true
+          sleep 60
+          for Y in 2026 2027; do
+            echo "--- $SITE/year/$Y/_probe.txt:"
+            curl -s -o /dev/null -w '%{http_code}\n' "$SITE/year/$Y/_probe.txt"
+          done
+          aws s3 rm $B/year/2026/_probe.txt
+          aws s3 rm $B/year/2027/_probe.txt
+
 # note there is no trailing slash between env.BASE_PATH and the *
