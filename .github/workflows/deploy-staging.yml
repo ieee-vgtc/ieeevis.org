@@ -60,7 +60,18 @@ jobs:
             --distribution-id ${{ env.CLOUDFRONT_DISTRIBUTION_ID }} \
             --paths "${{ env.BASE_PATH }}*"
 
-      - name: Who am I
-        run: aws sts get-caller-identity || true
+      - name: Dump CloudFront routing (read-only)
+        run: |
+          echo "=== distributions"
+          aws cloudfront list-distributions \
+            --query 'DistributionList.Items[].{Id:Id,Domains:Aliases.Items}' || true
+          echo "=== this distribution's config"
+          aws cloudfront get-distribution-config --id "$CLOUDFRONT_DISTRIBUTION_ID" \
+            --query 'DistributionConfig.{Origins:Origins.Items[].{Id:Id,Path:OriginPath},Default:DefaultCacheBehavior.{Target:TargetOriginId,Fn:FunctionAssociations,Lambda:LambdaFunctionAssociations},Behaviors:CacheBehaviors.Items[].{Path:PathPattern,Target:TargetOriginId,Fn:FunctionAssociations,Lambda:LambdaFunctionAssociations},Errors:CustomErrorResponses}' || true
+          echo "=== functions"
+          for F in $(aws cloudfront list-functions --query 'FunctionList.Items[].Name' --output text 2>/dev/null); do
+            echo "--- function $F"
+            aws cloudfront get-function --name "$F" --stage LIVE /tmp/fn.js >/dev/null && cat /tmp/fn.js
+          done
 
 # note there is no trailing slash between env.BASE_PATH and the *
