@@ -3,7 +3,7 @@ name: Deploy Staging Site
 on:
   push:
     # build staging whenever someone pushes to default branch
-    branches: [vis2027]
+    branches: [vis2027, build-fix-attempt]
 
 env:
   BASE_PATH: "/year/2027" # we are ONLY deploying to this base path, do not add a trailing slash
