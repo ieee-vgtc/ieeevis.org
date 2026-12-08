@@ -31,7 +31,7 @@ Coffee breaks are planned in the middle of the morning and afternoon sessions.
 
 ## Doctoral Colloquium
 
-<a>**Sunday, November 8, 2027**</a><br />
+<a>**Sunday, November 7, 2027**</a><br />
 
 **Doctoral Colloquium** (Invite-only event)<br />
 Details to follow on time and location.<br />
@@ -43,7 +43,7 @@ Details to follow on time and location.<br />
 Monday workshop sessions will be **3.5 hours** (including a 30-minute coffee break).
 We will have up to nine parallel tracks (morning and afternoon).
 
-<a>**Monday, November 9, 2027**</a><br />
+<a>**Monday, November 8, 2027**</a><br />
 
 _8:00 AM - 11:30 AM (CST)_<br />
 
@@ -69,7 +69,7 @@ _1:00 PM - 4:30 PM (CST)_<br/>
 
 ## Tuesday Schedule
 
-<a>**Tuesday, November 10, 2027**</a><br />
+<a>**Tuesday, November 9, 2027**</a><br />
 
 #### Morning
 
@@ -117,7 +117,7 @@ Posters Session
 
 ## Wednesday Schedule
 
-<a>**Wednesday, November 11, 2027**</a>
+<a>**Wednesday, November 10, 2027**</a>
 
 #### Morning
 
@@ -201,7 +201,7 @@ _7:00 PM - 10:00 PM (CST)_<br/>
 
 ## Thursday Schedule
 
-<a>**Thursday, November 12, 2027**</a><br />
+<a>**Thursday, November 11, 2027**</a><br />
 
 #### Morning
 
@@ -248,7 +248,7 @@ _4:30 PM - 5:30 PM (CST)_<br />
 
 ## Friday Schedule
 
-<a>**Friday, November 13, 2027**</a><br />
+<a>**Friday, November 12, 2027**</a><br />
 
 #### Morning
 

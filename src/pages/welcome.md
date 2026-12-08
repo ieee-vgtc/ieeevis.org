@@ -3,7 +3,7 @@ layout: /src/layouts/HomePageLayout.astro
 title: "Welcome to IEEE VIS 2027"
 description: "The premier forum for advances in visualization and visual analytics"
 event_location: "Chicago"
-event_date: "November 9 to 13"
+event_date: "November 7 to 12"
 logo_src: /assets/vis2027_logo.svg
 contact: general_chair@ieeevis.org
 image_src: /assets/corncobs.jpg

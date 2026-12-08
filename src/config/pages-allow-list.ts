@@ -5,7 +5,7 @@
 
 export const features = {
   weekOfVis: {
-    enabled: true,
+    enabled: false,
     sourceType:
       //
       "localTest",

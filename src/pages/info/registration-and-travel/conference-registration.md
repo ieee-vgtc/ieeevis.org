@@ -8,7 +8,7 @@ contact: finance@ieeevis.org
 
 ## IEEE VIS 2027 Registration
 
-We are excited to have you to join us at the 2027 IEEE Visualization and Visual Analytics Conference, November 9 - 13.
+We are excited to have you to join us at the 2027 IEEE Visualization and Visual Analytics Conference, November 7 - 12.
 The main conference will take place in Chicago, IL, USA.
 Satellite locations will also host in-person programs at Paris, France and Tianjin, China. See the [Satellite Locations](https://ieeevis.org/year/2027/satellites/) page for more details.
 
@@ -68,7 +68,7 @@ Anyone choosing to [stay at the conference hotel in Chicago](/year/2027/info/reg
 
 **All registrations include admission to sessions and events for the chosen days and location of attendance. Access to virtual content is also provided.**
 
-If attending on Wednesday in Chicago (November 11), all registration categories include admission for one person to [CLUSTER: The Practitioner's Summit](https://cluster-practitioners-summit.github.io/) and admission for one person to the conference banquet. The banquet will be hosted Wednesday night at the [MIT museum](https://mitmuseum.mit.edu/). Additional banquet tickets may be purchased through the registration site.
+If attending on Wednesday in Chicago (November 10), all registration categories include admission for one person to [CLUSTER: The Practitioner's Summit](https://cluster-practitioners-summit.github.io/) and admission for one person to the conference banquet. The banquet will be hosted Wednesday night at the [MIT museum](https://mitmuseum.mit.edu/). Additional banquet tickets may be purchased through the registration site.
 
 **Remember that each paper presented during the main conference proceedings MUST have at least one person complete a Full Conference or Author registration.** See above for details.
 

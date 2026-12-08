@@ -785,7 +785,7 @@ function formatPeopleForSession(session: SessionListItem) {
         });
       }
 
-      // Restore filters from the URL (?search=...&type=full&day=2027-11-10).
+      // Restore filters from the URL (?search=...&type=full&day=2027-11-09).
       const restoreFromUrl = (urlParams: URLSearchParams) => {
         const urlTypeParam = urlParams.get("type")?.trim().toLowerCase();
         if (urlTypeParam) {

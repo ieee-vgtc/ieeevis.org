@@ -9,7 +9,7 @@ sidebar: call-for-participation
 
 # IEEE VIS Posters
 
-The IEEE VIS 2027 Poster Program (Chicago, IL, Nov 9-13) welcomes contributions that showcase emerging ideas, work in progress, follow-up or extended studies, practical applications, and evaluations of existing visualization techniques.
+The IEEE VIS 2027 Poster Program (Chicago, IL, Nov 7-12) welcomes contributions that showcase emerging ideas, work in progress, follow-up or extended studies, practical applications, and evaluations of existing visualization techniques.
 
 Examples of appropriate visualization work include, but are not limited to
 
