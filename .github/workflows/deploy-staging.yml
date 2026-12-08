@@ -65,4 +65,13 @@ jobs:
           aws s3 ls s3://${{ secrets.AWS_S3_BUCKET_PRODUCTION }}/year/ || true
           aws s3 ls s3://${{ secrets.AWS_S3_BUCKET_PRODUCTION }}/year/2027/welcome/ || true
 
+      - name: Update root redirect
+        run: |
+          YEAR=$(node -p "require('./package.json').year")
+          printf '<html>\n  <head>\n    <meta http-equiv="refresh" content="0; url=/year/%s/welcome">\n  </head>\n</html>\n' "$YEAR" > root-index.html
+          aws s3 cp root-index.html s3://${{ secrets.AWS_S3_BUCKET_STAGING }}/index.html --content-type text/html --cache-control "max-age=300"
+          if [ -n "$CLOUDFRONT_DISTRIBUTION_ID" ]; then
+            aws cloudfront create-invalidation --distribution-id "$CLOUDFRONT_DISTRIBUTION_ID" --paths "/" "/index.html"
+          fi
+
 # note there is no trailing slash between env.BASE_PATH and the *
