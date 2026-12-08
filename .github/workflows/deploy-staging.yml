@@ -60,4 +60,9 @@ jobs:
             --distribution-id ${{ env.CLOUDFRONT_DISTRIBUTION_ID }} \
             --paths "${{ env.BASE_PATH }}*"
 
+      - name: Show what's in the bucket
+        run: |
+          aws s3 ls s3://${{ secrets.AWS_S3_BUCKET_PRODUCTION }}/year/ || true
+          aws s3 ls s3://${{ secrets.AWS_S3_BUCKET_PRODUCTION }}/year/2027/welcome/ || true
+
 # note there is no trailing slash between env.BASE_PATH and the *
