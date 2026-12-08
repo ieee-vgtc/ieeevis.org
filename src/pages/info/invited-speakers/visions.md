@@ -6,15 +6,13 @@ contact: visions@ieeevis.org
 active_nav: "Program"
 ---
 
-**New at VIS 2026,** VISions brings forward-thinking ideas to the broad visualization community, creating space for researchers and practitioners to consider where interactive visualization and visual analysis should go next.
+**New at VIS 2027,** VISions brings forward-thinking ideas to the broad visualization community, creating space for researchers and practitioners to consider where interactive visualization and visual analysis should go next.
 
 Rather than reporting on existing results, VISions talks propose new directions for the field. They may explore emerging trends, foundational technologies, compelling community challenges, overlooked topics, or alternative perspectives on visualization. Selected for their novelty, relevance, and potential to provoke productive discussion, these talks are intended to challenge assumptions and inspire future research and practice.
 
 We are delighted to announce our inaugural VISions speakers.
 
 ## Zhu-Tian Chen: Will Visualization Help Humans Act on Data or Help AI Act on Humans?
-
-<img class="visions-speaker-photo" src="/year/2026/assets/keynote-speakers/zhu-tian-chen.jpg" alt="Zhu-Tian Chen" />
 
 ### Abstract
 
@@ -31,8 +29,6 @@ For more information, visit his website at [https://chenzhutian.org/](https://ch
 
 ## Ana Crisan: Ways of Thinking, Ways of Doing, and the Future of Visualization Research
 
-<img class="visions-speaker-photo" src="/year/2026/assets/keynote-speakers/ana-crisan.jpg" alt="Ana Crisan" />
-
 ### Abstract
 
 Visualization research is inherently interdisciplinary, yet much of the field advances knowledge through two complementary modes of inquiry: design engineering, which explores what visualization systems could become through the creation of artifacts, and scientific empiricism, which seeks to understand how those systems work through observation and evidence. Increasingly, AI is transforming both. As models become capable of generating visualization designs, proposing experiments, and analyzing evidence, they force us to confront a fundamental question: what are the actual intellectual contributions of visualization research? I argue that when AI makes it easier to build artifacts and produce evidence, our field becomes less about creating things and measuring things, and more about shaping the spaces of possibility and knowledge that define our future. This shift elevates the importance of openness, reproducibility, and human agency, challenging us to rethink not only how we conduct visualization research, but why we do it.
@@ -45,4 +41,4 @@ Her work focuses on developing responsible, transparent, and trustworthy AI syst
 
 For more information, visit her website at [https://cs.uwaterloo.ca/~amcrisan](https://cs.uwaterloo.ca/~amcrisan).
 
-Each VISions talk has a discussion on its own page. The [session page](https://ieeevis.org/year/2026/program/session/conf-visions3/) links to both.
+Each VISions talk has a discussion on its own page. The [session page](https://ieeevis.org/year/2027/program/session/conf-visions3/) links to both.

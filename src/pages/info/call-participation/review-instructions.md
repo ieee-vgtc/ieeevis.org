@@ -9,9 +9,9 @@ active_nav: Contribute
 
 The success of the IEEE VIS papers program relies on a knowledgeable, experienced, and ethical community of reviewers. IEEE VIS employs a two-phase, [(author-optional)](https://ieeevis.org/year/2024/info/call-participation/paper-submission-guidelines#important-submission-requirements) double-blind review process that follows the review process for IEEE TVCG, the journal in which IEEE VIS full papers are published. Submissions are reviewed by at least 3 reviewers, at least 2 of which are PC members and at least 1 of which is an external member of the community. All reviewers are bound to the [ethics guidelines](http://tc.computer.org/vgtc/conferences/ethics-guidelines) of the IEEE VGTC.
 
-**New for 2026**: Primary reviewers may optionally invite a student reviewer for each submission! See more below.
+**New for 2027**: Primary reviewers may optionally invite a student reviewer for each submission! See more below.
 
-**Continuing for 2026**: Only one external reviewer will be invited per paper; this reviewer is invited by the secondary. Primary reviewers may optionally invite a junior reviewer for each submission! See more below.
+**Continuing for 2027**: Only one external reviewer will be invited per paper; this reviewer is invited by the secondary. Primary reviewers may optionally invite a junior reviewer for each submission! See more below.
 
 This page provides detailed instructions for both PC reviewers and external reviewers.
 
@@ -60,7 +60,7 @@ Please note that the Area Curation Committee (ACC) also continuously collects in
 1. Log onto the [PCS system](https://new.precisionconference.com/).
 2. Go to the Reviews tab.
 3. Click on “Provide areas of expertise”.
-4. Select “VGTC” for the Society, and “VIS 2026” for the Conference/Journal.
+4. Select “VGTC” for the Society, and “VIS 2027” for the Conference/Journal.
 5. Select your keywords.
 
 ## Bidding
@@ -71,7 +71,7 @@ We cannot overemphasize the importance of bidding: proper and timely bidding is 
 
 1. Log onto the [PCS system](https://new.precisionconference.com/).
 2. Go to the Reviews tab.
-3. Click on the “Review (as a committee member)” action for the “VIS 2026 Papers” category.
+3. Click on the “Review (as a committee member)” action for the “VIS 2027 Papers” category.
 4. Click on the “Conflicts” link.
 5. Click the checkbox for each author with whom you are in conflict. The checkbox will flash green to indicate that your conflict has been recorded. There is no submit button on this page.
 
@@ -83,7 +83,7 @@ You can type an institution name in the “Search” box in the upper-right corn
 
 To bid papers, continue to follow these steps:
 
-1. Click on “VIS 2026 Papers” under the Reviews tab to return to your main reviewing page.
+1. Click on “VIS 2027 Papers” under the Reviews tab to return to your main reviewing page.
 2. Click on the “Bidding” link.
 3. For bidding, you will see four options for each submission: want, willing, reluctant, and conflict. The conflicted papers should be pre-selected as conflicts, based on steps 4-5 above: these papers will show “author conflict” instead of the radio buttons.
 
@@ -112,7 +112,7 @@ Another way to find papers that match your expertise and interest is to use (1) 
 - Make certain that the reviewer is NOT from the same institution/group as any of the PC members assigned to the paper. This constraint is to avoid one academic perspective or geographic location having too much influence on a single paper.
 - Do not assign reviews to your current or former students or postdocs. We want to promote a diversity of opinions in the reviewer panel. After 10 years after graduation, you may consider recruiting them.
 - Avoid assigning external reviewers who are too junior to be qualified as reviewers. With a single external reviewer for each paper, we cannot afford to use the VIS review process for training students in the art of reviewing papers.
-- **New in 2026:** Authors may (but do not have to) suggest 1–3 external reviewers that they think are competent to review their work. As a secondary reviewer you **are not bound by these suggestions**, but can consider them. If you do, please pay extra attention to ensure that there is no conflict of interest with the authors, and that all other points listed above are observed.
+- **New in 2027:** Authors may (but do not have to) suggest 1–3 external reviewers that they think are competent to review their work. As a secondary reviewer you **are not bound by these suggestions**, but can consider them. If you do, please pay extra attention to ensure that there is no conflict of interest with the authors, and that all other points listed above are observed.
 
 Consider the mix of expertise and experience across all reviewers, including varied career stages, gender diversity, regional diversity, practitioners and researchers, industry and academia, etc. We aim for a good mix of perspectives.
 
@@ -130,7 +130,7 @@ PCS has an option to suggest reviewers according to a match score. This list of 
 
 **Batch release of initial external requests**. The first round of invitations to external reviewers will be released in a single batch on April 11, to encourage externals to make immediate decisions for which requests to accept. After that, review requests will be sent out immediately. PC members should prepare a list of multiple suitable externals for each paper as backup possibilities, in addition to your initial choice, so that you can send another request immediately if your initial request(s) are declined. PC members should actively check that invited external reviewers accept the invitation. If they decline or do not respond in a timely manner (i.e., within a few days of the request being sent), please send a request to the next person on your list as soon as possible.
 
-**Do not ask other PC, APC, or OPC members to be external reviewers**. The full Program Committee listing can be found on the [conference website PC page](../../committees/program-committees#full-papers-program-committee). (Note that they are also marked as “cmte” on the review assignment screen in PCS.) The Area Papers Chairs and Overall Papers Chairs are listed on the [conference website Organizers page](../../committees/conference-committee). In addition, do not ask the EiC (Editor in Chief) or A-EiCs (Associate Editor in Chiefs) of IEEE TVCG to be external reviewers as they also oversee the review process and should remain neutral. For 2026, TVCG EiC is Wenping Wang, and visualization-related A-EiCs are Shixia Liu, Daniel Weiskopf, and Tamara Munzner.
+**Do not ask other PC, APC, or OPC members to be external reviewers**. The full Program Committee listing can be found on the [conference website PC page](../../committees/program-committees#full-papers-program-committee). (Note that they are also marked as “cmte” on the review assignment screen in PCS.) The Area Papers Chairs and Overall Papers Chairs are listed on the [conference website Organizers page](../../committees/conference-committee). In addition, do not ask the EiC (Editor in Chief) or A-EiCs (Associate Editor in Chiefs) of IEEE TVCG to be external reviewers as they also oversee the review process and should remain neutral. For 2027, TVCG EiC is Wenping Wang, and visualization-related A-EiCs are Shixia Liu, Daniel Weiskopf, and Tamara Munzner.
 
 ## First Round Reviewing
 
@@ -166,7 +166,7 @@ Primaries:
 - As soon as possible, initiate discussion with the other reviewers to discuss whether the paper should be conditionally accepted or rejected for publication.
 - Ensure that all reviewers contribute to the discussion about the paper. Consider contacting external reviewers directly if they are not responsive. This involvement is particularly important since there is only a single external reviewer per paper.
 - If you have invited a junior reviewer for a paper, **you must verify and ensure that their expertise is set as "junior"** in their review. Furthermore, please check your junior reviewer's review carefully and give feedback and points of improvement as necessary.
-- By the end of the discussion period, write a summary review with a recommendation of conditional acceptance or rejection based on the reviews and the discussion. _This summary review MUST explicitly spell out what the conditions are for turning a conditionally accepted paper into an accepted one._ The authors need to know what is required of them as well as what comments they should consider but that aren’t required to address. If you and the secondary reviewer cannot agree on a recommendation for a submission, please document the discussion in the confidential portion of the summary review. If views have changed or consensus cannot be achieved, please let the papers chairs know the reason in the confidential comments. NEW for 2026: Indicate the primary reason for a reject decision by selecting the appropriate radio button in the summary review form. **Summary reviews are due on May 15.**
+- By the end of the discussion period, write a summary review with a recommendation of conditional acceptance or rejection based on the reviews and the discussion. _This summary review MUST explicitly spell out what the conditions are for turning a conditionally accepted paper into an accepted one._ The authors need to know what is required of them as well as what comments they should consider but that aren’t required to address. If you and the secondary reviewer cannot agree on a recommendation for a submission, please document the discussion in the confidential portion of the summary review. If views have changed or consensus cannot be achieved, please let the papers chairs know the reason in the confidential comments. NEW for 2027: Indicate the primary reason for a reject decision by selecting the appropriate radio button in the summary review form. **Summary reviews are due on May 15.**
 
 Secondaries:
 
@@ -190,7 +190,7 @@ Primaries: For each of the papers for which you are the primary reviewer and tha
 
 1. READ THE SUMMARY OF CHANGES AND REVISED PAPER, and consider whether the authors adequately addressed the required changes from your summary review. For most cases, deciding whether a revised version of a paper is acceptable is a decision that the primary can make on their own. If you have any doubt, feel free to initiate a discussion with the secondary. If you think that there remain any minor issues that authors can fix simply, PCS also allows you to communicate anonymously with the authors. If you do this, please let the paper chairs know so we can re-open the paper for author edits. In communicating with authors, be careful not to send email with your signature attached, to maintain your anonymity. Finally, if applicable please also check revisions to supplementary material.
 2. WRITE A RESPONSE. First select a final decision for the paper in your review form for the paper. The options are “Accept” and “Unsure”. It is relatively rare that papers are rejected at this stage, so if you find yourself selecting the “Unsure” rating, please communicate with the APCs as soon as possible. Next, add text in the “Second round comments (public)” text box indicating that you have read the changed document and include any other responses you may have. Please note that you can still make requests for cosmetic fixes (e.g., typos, etc) for the camera-ready copy. However, you should not be requesting new substantive changes. Also fill in the form items on the acceptability of the supplementary material, and recommend a publicity image if applicable.
-3. **NEW IN 2026:** For (accepted) papers that contain empirical work with people, ensure that they report an IRB (or equivalent, ideally with a case number) approval or the exemption of it as well as that informed consent from the participants was obtained or why it was not done. This is required for all IEEE publications (see Section 8.1.1 General.E of the [IEEE Publication Services and Products Board Operations Manual](https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf), and is in the interest of all paper authors. This issue is not a reason for rejection but needs to be fixed in the paper in time for the final version.
+3. **NEW IN 2027:** For (accepted) papers that contain empirical work with people, ensure that they report an IRB (or equivalent, ideally with a case number) approval or the exemption of it as well as that informed consent from the participants was obtained or why it was not done. This is required for all IEEE publications (see Section 8.1.1 General.E of the [IEEE Publication Services and Products Board Operations Manual](https://pspb.ieee.org/images/files/PSPB/opsmanual.pdf), and is in the interest of all paper authors. This issue is not a reason for rejection but needs to be fixed in the paper in time for the final version.
 
 # External Reviewing Instructions
 
@@ -210,7 +210,7 @@ Please read through the [summary of the keywords](../paper-keywords), which incl
 1. Log onto the [PCS system](https://new.precisionconference.com/).
 2. Go to the Reviews tab.
 3. Click on “Provide areas of expertise”.
-4. Select “VGTC” for the Society, and “VIS 2026” for the Conference/Journal.
+4. Select “VGTC” for the Society, and “VIS 2027” for the Conference/Journal.
 5. Select your keywords.
 
 ## Reviewing
@@ -246,7 +246,7 @@ Overall, we strongly encourage you to use positive framing in writing reviews—
 
 ## Supplemental Materials
 
-Authors are encouraged to include supplemental material with their submission. The [Open Practices Supplemental Material FAQ](/year/2026/info/open-practices/supplemental-material-faq) provides guidance on how to do so in VIS publications. Although these guidelines are not mandatory, reviewers are encouraged to be familiar with them and should not penalize a submission for adhering to the recommendations. In particular:
+Authors are encouraged to include supplemental material with their submission. The [Open Practices Supplemental Material FAQ](/year/2027/info/open-practices/supplemental-material-faq) provides guidance on how to do so in VIS publications. Although these guidelines are not mandatory, reviewers are encouraged to be familiar with them and should not penalize a submission for adhering to the recommendations. In particular:
 
 - Authors may deposit supplemental material at any location for a final VIS publication. During the review phase, authors may upload files to the review system (PCS) or to an external repository with timestamp support such as https://osf.io or https://github.com/.
 - Authors may upload various types of material, such as data, code, videos, demos, or appendices—see the open practices guidelines for a more exhaustive list of examples.

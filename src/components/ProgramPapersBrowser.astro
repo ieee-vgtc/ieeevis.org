@@ -26,7 +26,7 @@ const dayParts = (ms: number) => {
   const date = new Date(ms);
   const fmt = (options: Intl.DateTimeFormatOptions) =>
     new Intl.DateTimeFormat("en-US", {
-      timeZone: "US/Eastern",
+      timeZone: "US/Central",
       ...options,
     }).format(date);
   const [month, day, year] = fmt({
@@ -911,7 +911,7 @@ const typeOptions = groupProgramTypeOptions(
       )) {
         renderTimeParts(
           node,
-          startTimePartsForMode(node.dataset.start || "", mode, "US/Eastern"),
+          startTimePartsForMode(node.dataset.start || "", mode, "US/Central"),
         );
       }
     });
@@ -1049,7 +1049,7 @@ const typeOptions = groupProgramTypeOptions(
                 startTimePartsForMode(
                   start,
                   getSavedTimezoneMode(),
-                  "US/Eastern",
+                  "US/Central",
                 ),
               );
               heading.append(time);
@@ -1233,7 +1233,7 @@ const typeOptions = groupProgramTypeOptions(
         instantPartsForMode(
           node.dataset.tzInstant!,
           mode,
-          node.dataset.tzConference || "US/Eastern",
+          node.dataset.tzConference || "US/Central",
         ),
       );
     }

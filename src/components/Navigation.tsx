@@ -33,8 +33,8 @@ export default function Navigation({
         <div className="logo--nav flex-none text-lg text-red-700 p-4 md:p-2 lg:p-4">
           <a href={withBaseURL(`/welcome`)}>
             <img
-              src={withBaseURL(`/assets/vis2026_logo_white.svg`)}
-              alt="VIS 2026"
+              src={withBaseURL(`/assets/vis2027_logo_white.svg`)}
+              alt="VIS 2027"
             />
           </a>
         </div>
@@ -60,7 +60,7 @@ export default function Navigation({
               the two would stack vertically, and md:order-last puts the row at
               the right-hand end of the menu. */}
           <div className="md:order-last md:flex md:h-full md:items-center">
-            <AccountMenu />
+            {/* <AccountMenu /> */}
             <Search externalLinks={externalLinks} />
           </div>
 

@@ -3,7 +3,6 @@ import PageLayout from "../../layouts/PageLayout.astro";
 import ProgramHeader from "../../components/ProgramHeader.astro";
 import { fetchAllPapers, fetchAllSessions } from "../../utils/paperData";
 import { withBaseURL } from "../../utils/withBaseURL";
-import { venueRoomHref } from "../../utils/venueLink";
 import {
   getProgramEventTypeLabel,
   groupProgramTypeOptions,
@@ -16,7 +15,7 @@ import {
 } from "../../utils/week-of-utils";
 
 // TODO make environment variable to easily set up for future years
-const CONFERENCE_TIME_ZONE = "US/Eastern";
+const CONFERENCE_TIME_ZONE = "US/Central";
 const PIXELS_PER_MINUTE = 1.18;
 const MIN_TIMELINE_HEIGHT = 560;
 const TIMELINE_BUFFER_MINUTES = 0;
@@ -668,7 +667,7 @@ const frontmatter = {
         style={`--calendar-day-count: ${dayGroups.length}; --calendar-column-count: ${dayGroups.length}; --timeline-height: ${timelineHeightPx}px; --timeline-start-minute: ${timelineStartMinute}; --timeline-minute-span: ${timelineMinuteSpan};`}
       >
         <div class="calendar-timeline-header">
-          <div class="calendar-time-header" data-time-header>Boston</div>
+          <div class="calendar-time-header" data-time-header>Chicago</div>
           {
             dayGroups.map((dayGroup) => (
               <div class="calendar-day-header-compact">
@@ -764,13 +763,6 @@ const frontmatter = {
                         data-session-title={session.title}
                         data-session-event={session.eventTitle}
                         data-session-room={session.room}
-                        data-venue-href={
-                          venueRoomHref(
-                            session.track,
-                            session.startISO,
-                            session.title,
-                          ) ?? undefined
-                        }
                         data-type={session.eventType}
                         data-session-type={session.eventType}
                         data-day-group={dayGroup.dayKey}
@@ -833,7 +825,7 @@ const frontmatter = {
           >
             <div class="calendar-timeline-header">
               <div class="calendar-time-header" data-time-header>
-                Boston
+                Chicago
               </div>
               {dayGroup.rooms.map((roomGroup) => (
                 <div
@@ -915,13 +907,6 @@ const frontmatter = {
                           data-session-title={session.title}
                           data-session-event={session.eventTitle}
                           data-session-room={session.room}
-                          data-venue-href={
-                            venueRoomHref(
-                              session.track,
-                              session.startISO,
-                              session.title,
-                            ) ?? undefined
-                          }
                           data-type={session.eventType}
                           data-session-type={session.eventType}
                           data-day-group={dayGroup.dayKey}
@@ -1240,10 +1225,10 @@ const frontmatter = {
         for (const header of timeHeaders) {
           header.textContent =
             mode === "conference"
-              ? "Boston"
+              ? "Chicago"
               : mode === "local"
                 ? "Local"
-                : "Boston | Local";
+                : "Chicago | Local";
         }
       };
 
@@ -1523,16 +1508,7 @@ const frontmatter = {
             if (room === "TBA") {
               tempRoom = "Room to be announced";
             }
-            // A link to the room on the venue map when it's on the map.
-            const venueHref = bar.getAttribute("data-venue-href");
-            if (venueHref && room !== "TBA") {
-              const link = document.createElement("a");
-              link.href = venueHref;
-              link.textContent = tempRoom;
-              overlayRoom.replaceChildren(link);
-            } else {
-              overlayRoom.textContent = tempRoom;
-            }
+            overlayRoom.textContent = tempRoom;
           }
           overlayMeta.textContent = [type, event].filter(Boolean).join(" · ");
 

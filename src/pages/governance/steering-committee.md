@@ -6,7 +6,7 @@ layout: /src/layouts/PageLayout.astro
 active_nav: "Organization & History"
 ---
 
-The task of the IEEE VIS Steering Committee (VSC) is to provide long-term scientific and organizational oversight of IEEE VIS. The mission statement of the VSC can be [found here](/year/2026/governance/vsc-mission-statement).
+The task of the IEEE VIS Steering Committee (VSC) is to provide long-term scientific and organizational oversight of IEEE VIS. The mission statement of the VSC can be [found here](/year/2027/governance/vsc-mission-statement).
 
 Current members of the VSC are:
 
@@ -20,10 +20,10 @@ Current members of the VSC are:
 | Christoph Garth          | _RPTU Kaiserslautern-Landau_ |
 | Tim Dwyer                | _Monash University_          |
 
-## VIS Executive and Steering Committee Elections
+## VIS Steering Committee Elections
 
 Each year the VIS community elects one new member each to the VEC and VSC.
-See the [VIS Elections](/year/2026/info/elections) page for more details.
+See the [VIS Elections](/year/2027/info/elections) page for more details.
 
 ## Public Meeting Notes
 
