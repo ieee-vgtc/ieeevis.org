@@ -7,7 +7,7 @@ sidebar: community
 contact: community@ieeevis.org
 ---
 
-## Welcome to the VIS 2026 buddies program
+## Welcome to the VIS 2027 buddies program
 
 VisBuddies brings together new and returning VIS attendees with similar interests. For _newcomers_, this is a chance to meet experienced researchers in the field. For _returning attendees_, it is a chance to meet new members joining VIS and welcome them into our community.
 
@@ -21,10 +21,10 @@ Example VisBuddies activities include:
 
 ### Contact
 
-For more information, contact IEEE VIS 2026 Community/Meetups/Elections Chairs:
+For more information, contact IEEE VIS 2027 Community/Meetups/Elections Chairs:
 
-- Kyle Hall, _Temple University_
 - Lijie Yao, _Xi’an Jiaotong-Liverpool University_
 - Carmen Hull, _Northeastern University_
+- Takanori Fujiwara, _University of Arizona_
 
 email: [community@ieeevis.org](mailto:community@ieeevis.org)

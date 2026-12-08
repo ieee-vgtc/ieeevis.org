@@ -16,7 +16,6 @@ import {
 } from "../../../utils/discussions";
 import { ogDescription } from "../../../utils/ogDescription";
 import { displayRoomName } from "../../../utils/week-of-utils";
-import { venueRoomHref } from "../../../utils/venueLink";
 import { youtubeEmbedUrl } from "../../../utils/youtube";
 import { fetchAllSessions } from "../../../utils/paperData";
 import type { Paper } from "../../../types/paper";
@@ -180,16 +179,11 @@ const sessionHref =
     `/program/session/${presentation.session.event_prefix}-${presentation.session.session_id}`,
   );
 
-const CONFERENCE_TIME_ZONE = "US/Eastern";
+const CONFERENCE_TIME_ZONE = "US/Central";
 const presentationDetails = presentation && {
   talkStart: presentation.slot.time_start || presentation.session.time_start,
   talkEnd: presentation.slot.time_end || presentation.session.time_end,
   room: presentation.session.room_name || "TBA",
-  venueHref: venueRoomHref(
-    presentation.session.track,
-    presentation.session.time_start,
-    presentation.session.title,
-  ),
   // e.g. "Satellite (Paris)" or "Pre-recorded"; "Premise" is in person.
   mode:
     presentation.slot.presentation_mode &&
@@ -247,7 +241,7 @@ const ogDesc =
   ogDescription(paper.abstract) ||
   ogDescription(
     [authorNames, venue].filter(Boolean).join(" — ") ||
-      "A paper presented at IEEE VIS 2026.",
+      "A paper presented at IEEE VIS 2027.",
   );
 
 const frontmatter = {
@@ -256,8 +250,8 @@ const frontmatter = {
   ogType: "article",
   ogImage: paper.social_image_url,
   ogImageAlt: paper.social_image_url
-    ? `First page of the IEEE VIS 2026 paper “${paper.title}”.`
-    : `Social card for the IEEE VIS 2026 paper “${paper.title}”.`,
+    ? `First page of the IEEE VIS 2027 paper “${paper.title}”.`
+    : `Social card for the IEEE VIS 2027 paper “${paper.title}”.`,
   active_nav: "Program",
   contact: "web@ieeevis.org",
   full_width: true,
@@ -451,13 +445,7 @@ const eventNoun = eventType.toLowerCase();
             </dd>
             <dt>Room</dt>
             <dd>
-              {presentationDetails.venueHref ? (
-                <a href={presentationDetails.venueHref}>
-                  {displayRoomName(presentationDetails.room)}
-                </a>
-              ) : (
-                displayRoomName(presentationDetails.room)
-              )}
+              {displayRoomName(presentationDetails.room)}
               {presentationDetails.mode && (
                 <span class="presentation-details__note">
                   {" "}

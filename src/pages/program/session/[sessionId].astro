@@ -16,7 +16,6 @@ import type {
 import { displayRoomName } from "../../../utils/week-of-utils";
 import { getProgramEventTypeLabel } from "../../../utils/programEventTypeLabel";
 import { withBaseURL } from "../../../utils/withBaseURL";
-import { venueRoomHref, venueSpaceOf } from "../../../utils/venueLink";
 import { youtubeEmbedUrl } from "../../../utils/youtube";
 
 // The site runs output: "server" (needed for the Auth0 callback route), which
@@ -132,16 +131,7 @@ const watchFrom = (slot: ProgramTimeSlot) => {
 };
 
 const sessionPageId =`${session.event_prefix}-${session.session_id}`;
-const venueHref = venueRoomHref(
-  session.track,
-  session.time_start,
-  session.title,
-);
-const venueSpace = venueSpaceOf(session.track, session.title);
-const roomLabel =
-  venueSpace && venueSpace.roomId !== session.track
-    ? venueSpace.name
-  : displayRoomName(session.room_name || "TBA");
+const roomLabel = displayRoomName(session.room_name || "TBA");
 const discussionUri = sessionDiscussionUri(sessionPageId, session.time_slots);
 
 const eventTypeLabel = getProgramEventTypeLabel(event.event_type || "other");
@@ -231,9 +221,7 @@ const DISCUSSION_SECTION_ID = "discussion";
       </p>
       <p class="program-event-meta">
         <strong class="mr-2">Room:</strong>
-        {
-          venueHref ? <a href={venueHref}>{roomLabel}</a> : roomLabel
-        }
+        {roomLabel}
       </p>
       {
         (session.other_location || session.other_location_url) && (

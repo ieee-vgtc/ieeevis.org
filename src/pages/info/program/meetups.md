@@ -1,5 +1,5 @@
 ---
-title: IEEE VIS 2026 Meetups
+title: IEEE VIS 2027 Meetups
 description: "Meetups at IEEE VIS, community-organized sessions on shared topics. The accepted list will be announced closer to the conference."
 layout: /src/layouts/PageLayout.astro
 contact: community@ieeevis.org
@@ -21,7 +21,7 @@ Here is the list of the accepted meetups.
 - [VISability Meetup: Disabled and Accessibility Researchers at VIS](#visability)
 - [Visualization Authoring as Sensemaking Strategy](#sensemaking)
 - [Q&A with Senior Visualization Researchers on Career Directions and Funding Resources](#seniors)
-- [VIS 2026 OC Kickoff Meeting](#2026ockickoff)
+- [VIS 2027 OC Kickoff Meeting](#2026ockickoff)
 - [Meetup: Velo Club de Vis](#velo)
 - [Inclusive Future Generation - AI & Visualization Skills](#inclusive)
 - [VIS meets Robust Statistics](#statistics)

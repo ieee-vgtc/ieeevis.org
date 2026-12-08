@@ -1,7 +1,7 @@
 ---
 layout: /src/layouts/PageLayout.astro
-title: "VIS 2026 OC Dinner"
-description: "The IEEE VIS 2026 Organizing Committee Dinner, an invitation-only thank-you for the volunteers who make the conference happen."
+title: "VIS 2027 OC Dinner"
+description: "The IEEE VIS 2027 Organizing Committee Dinner, an invitation-only thank-you for the volunteers who make the conference happen."
 contact: social_events@ieeevis.org
 sidebar: social-events
 active_nav: "Program"
@@ -23,7 +23,7 @@ This wine cellar developed into today's **Melker Stiftskeller**, which serves ex
 We will have a **buffet and drinks**.
 
 <p>
-    <img src="/year/2026/assets/venue-and-travel/oc-dinner.png" />
+    <img src="/year/2027/assets/venue-and-travel/oc-dinner.png" />
 </p>
 
 **Address:**<br />

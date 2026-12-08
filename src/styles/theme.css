@@ -20,24 +20,26 @@
   --border-width-4: 3px;
   --border-width-8: 8px;
 
-  --color-accent: #693a19;
-  --color-accent-minor: #df6824;
-  --color-accent-blue: #bb4a72;
-  --color-accent-secondaryBackground: #f3dfcf;
+  /* VIS 2027 palette: red #bf362d, navy #23356d and light blue #7bb4e2 for
+     content, #f1f1f1 for backgrounds. */
+  --color-accent: #23356d;
+  --color-accent-minor: #7bb4e2;
+  --color-accent-blue: #23356d;
+  --color-accent-secondaryBackground: #f1f1f1;
 
-  --color-primary: #df6824;
-  --color-primary-800: #934e13;
-  --color-primary-700: #c4681a;
-  --color-primary-600: #df6824;
-  --color-primary-500: #f79b4d;
-  --color-primary-200: #f9b479;
+  --color-primary: #bf362d;
+  --color-primary-800: #862620;
+  --color-primary-700: #a52e27;
+  --color-primary-600: #bf362d;
+  --color-primary-500: #d6655d;
+  --color-primary-200: #e9a29d;
   --color-primary-100: white;
 
-  --color-secondary: #bb4a72;
-  --color-secondary-800: #b41268;
-  --color-secondary-700: #bb4a72;
-  --color-secondary-600: #e7459c;
-  --color-secondary-200: #ed74b5;
+  --color-secondary: #23356d;
+  --color-secondary-800: #18244b;
+  --color-secondary-700: #23356d;
+  --color-secondary-600: #3a5296;
+  --color-secondary-200: #7bb4e2;
   --color-secondary-100: white;
 
   --color-black-default: black;

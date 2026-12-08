@@ -7,7 +7,7 @@
 <div class="tz-toggle" data-tz-toggle role="group" aria-label="Timezone display">
   <span class="tz-toggle__label">Timezone</span>
   <button type="button" data-tz-value="conference" aria-pressed="true"
-    >Conference (Boston)</button
+    >Conference (Chicago)</button
   >
   <button type="button" data-tz-value="local" aria-pressed="false">Local</button>
   <button type="button" data-tz-value="both" aria-pressed="false">Both</button>
@@ -75,7 +75,7 @@
           node.dataset.tzStart!,
           node.dataset.tzEnd!,
           mode,
-          node.dataset.tzConference || "US/Eastern",
+          node.dataset.tzConference || "US/Central",
           {
             withDate: node.hasAttribute("data-tz-date"),
             suffix: node.hasAttribute("data-tz-suffix"),

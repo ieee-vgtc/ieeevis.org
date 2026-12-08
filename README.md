@@ -2,11 +2,12 @@
 
 Hi! This is the Astro version of the [IEEE VIS website](http://ieeevis.org).
 
-The `vis2026` branch (the page you're currently viewing) is the current year's website.
+The `vis2027` branch (the page you're currently viewing) is the current year's website.
 
 To edit files in other years, check out the other `vis*` branches. Click the below links to teleport:
 
-- [vis2025](https://github.com/ieee-vgtc/ieeevis.org/tree/vis2024) - the 2025 redesign
+- [vis2026](https://github.com/ieee-vgtc/ieeevis.org/tree/vis2026) - the 2025 redesign
+- [vis2025](https://github.com/ieee-vgtc/ieeevis.org/tree/vis2025) - the 2025 redesign
 - [vis2024](https://github.com/ieee-vgtc/ieeevis.org/tree/vis2024) - the 2024 redesign
 - [vis2023](https://github.com/ieee-vgtc/ieeevis.org/tree/vis2023) - the 2023 redesign
 - [vis2022](https://github.com/ieee-vgtc/ieeevis.org/tree/vis2022) - the 2022 redesign

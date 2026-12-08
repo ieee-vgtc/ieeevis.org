@@ -1,5 +1,4 @@
 ---
-import { venueRoomHref } from "../../utils/venueLink";
 import PageLayout from "../../layouts/PageLayout.astro";
 import ProgramHeader from "../../components/ProgramHeader.astro";
 import ProgramCard from "../../components/ProgramCard.astro";
@@ -14,7 +13,7 @@ import { typeColors, typeTextColors } from "../../utils/week-of-utils";
 import TimeParts from "../../components/TimeParts.astro";
 import { startTimePartsForMode } from "../../utils/timezoneMode";
 
-const CONFERENCE_TIME_ZONE = "US/Eastern";
+const CONFERENCE_TIME_ZONE = "US/Central";
 
 type SessionListItem = {
   id: string;
@@ -173,13 +172,11 @@ const dayOptions = dayGroups.map((dayGroup) => ({
 const typeOptions = groupProgramTypeOptions(sortedTypes.map((sessionType) => ({
   value: sessionType,
   label: getProgramEventTypeLabel(sessionType),
-  color: typeColors[sessionType] || "#df6824",
+  color: typeColors[sessionType] || "#bf362d",
 })));
 
 function formatNotesForSession(session: SessionListItem) {
-  // The room links to the venue map when it's on the map.
-  const href = venueRoomHref(session.track, session.startISO, session.title);
-  return [{ label: "Room", text: session.room, href: href ?? undefined }];
+  return [{ label: "Room", text: session.room }];
 }
 // Workshops, tutorials, associated events, and contests are run by their
 // organizers, so show those on the card instead of the session chair when the
@@ -350,7 +347,7 @@ function formatPeopleForSession(session: SessionListItem) {
                       data-search={session.searchText}
                       data-start={session.startISO}
                       data-end={session.endISO}
-                      accentColor={typeColors[session.eventType] || "#df6824"}
+                      accentColor={typeColors[session.eventType] || "#bf362d"}
                       title={session.title}
                       titleColor={typeTextColors[session.eventType] || "#111827"}
                       titleHref={`/program/session/${session.eventSlug}`}
@@ -788,7 +785,7 @@ function formatPeopleForSession(session: SessionListItem) {
         });
       }
 
-      // Restore filters from the URL (?search=...&type=full&day=2026-11-10).
+      // Restore filters from the URL (?search=...&type=full&day=2027-11-09).
       const restoreFromUrl = (urlParams: URLSearchParams) => {
         const urlTypeParam = urlParams.get("type")?.trim().toLowerCase();
         if (urlTypeParam) {

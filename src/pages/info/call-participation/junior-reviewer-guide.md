@@ -52,7 +52,7 @@ Primary reviewers who invite junior reviewers commit to mentoring them throughou
 
 **Important**: Primary reviewers should do their best not to influence the junior reviewer's decision or try to align their opinion with their own.
 
-Junior reviewers will be directed to the standard [IEEE VIS reviewing guidelines](/year/2026/info/call-participation/review-instructions) and receive clear instructions about their role in the process. Their reviews should maintain the same professional standards as other reviews, though they are considered advisory in nature.
+Junior reviewers will be directed to the standard [IEEE VIS reviewing guidelines](/year/2027/info/call-participation/review-instructions) and receive clear instructions about their role in the process. Their reviews should maintain the same professional standards as other reviews, though they are considered advisory in nature.
 
 ## Writing a Junior Review
 
@@ -122,7 +122,7 @@ When are you sufficiently experienced to work independently as a full reviewer f
 
 ## Review Resources and Guides
 
-- The [IEEE VIS Reviewing Guide](https://ieeevis.org/year/2026/info/call-participation/review-instructions)
+- The [IEEE VIS Reviewing Guide](https://ieeevis.org/year/2027/info/call-participation/review-instructions)
 - [How to Review HCI/Visualization Papers (Niklas Elmqvist)](https://niklaselmqvist.medium.com/how-to-review-hci-visualization-papers-7e51141c3868)
 - [Mistakes Reviewers Make (Niklas Elmqvist)](https://niklaselmqvist.medium.com/mistakes-reviewers-make-ce3a4c595aa2)
 - [Tips for being a Good Visualization Paper Reviewer (John Stasko)](https://jts3blog.wordpress.com/2016/12/23/tips-for-being-a-good-visualization-paper-reviewer/)

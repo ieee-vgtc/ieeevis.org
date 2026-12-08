@@ -1,7 +1,7 @@
 ---
 layout: /src/layouts/PageLayout.astro
-title: "VIS 2026 Welcome Reception"
-description: "The IEEE VIS 2026 Welcome Reception, an evening of drinks and conversation to open the conference week. Details to be announced."
+title: "VIS 2027 Welcome Reception"
+description: "The IEEE VIS 2027 Welcome Reception, an evening of drinks and conversation to open the conference week. Details to be announced."
 contact: social_events@ieeevis.org
 sidebar: social-events
 active_nav: "Program"
@@ -9,7 +9,7 @@ active_nav: "Program"
 
 Details TBD.
 
-<!-- The VIS 2026 **Welcome Reception** will take place outside the convention center.
+<!-- The VIS 2027 **Welcome Reception** will take place outside the convention center.
 
 ## Location
 
@@ -22,8 +22,8 @@ The museum is reserved exclusively for us.
 
 <table>
     <tr>
-        <td><img src="/year/2026/assets/venue-and-travel/reception-nhm.png" /></td>
-        <td><img src="/year/2026/assets/venue-and-travel/reception-nhm-inside.png" /></td>
+        <td><img src="/year/2027/assets/venue-and-travel/reception-nhm.png" /></td>
+        <td><img src="/year/2027/assets/venue-and-travel/reception-nhm-inside.png" /></td>
     </tr>
 </table>
 
