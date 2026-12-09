@@ -1,0 +1,72 @@
+name: Root redirect - point / at the current year
+
+# Run by hand from the Actions tab. Rewrites the index.html at the root of the
+# distribution's default-origin bucket (what "/" serves) so it redirects to
+# /year/<year in package.json>/welcome. Refuses to run unless that page is
+# already being served. With "apply" unchecked it only prints what it would do.
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Which site"
+        type: choice
+        options: [staging, production]
+        default: staging
+      apply:
+        description: "Actually replace the root index.html (leave unchecked for a dry run)"
+        type: boolean
+        default: false
+
+jobs:
+  root-redirect:
+    runs-on: ubuntu-latest
+    env:
+      AWS_PAGER: ""
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_DEPLOY_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ inputs.target == 'production' && secrets.AWS_REGION_PRODUCTION || secrets.AWS_REGION_STAGING }}
+
+      - name: Update root redirect
+        env:
+          DIST_ID: ${{ inputs.target == 'production' && secrets.AWS_DISTRIBUTION_ID_PRODUCTION || secrets.AWS_DISTRIBUTION_ID_STAGING }}
+          SITE: ${{ inputs.target == 'production' && 'https://ieeevis.org' || 'https://staging.ieeevis.org' }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          YEAR=$(node -p "require('./package.json').year")
+
+          CODE=$(curl -s -o /dev/null -w '%{http_code}' "$SITE/year/$YEAR/welcome/")
+          echo "$SITE/year/$YEAR/welcome/ -> $CODE"
+          if [ "$CODE" != "200" ]; then
+            echo "The $YEAR site isn't being served yet; not touching the root redirect."
+            exit 1
+          fi
+
+          BUCKET=$(aws cloudfront get-distribution-config --id "$DIST_ID" | jq -r '
+            .DistributionConfig as $c
+            | $c.DefaultCacheBehavior.TargetOriginId as $t
+            | $c.Origins.Items[] | select(.Id == $t) | .DomainName | sub("\\.s3[.-].*$"; "")')
+          echo "Default-origin bucket: $BUCKET"
+
+          echo "--- current root index.html (keep this to undo):"
+          aws s3 cp "s3://$BUCKET/index.html" - || echo "(none)"
+
+          printf '<html>\n  <head>\n    <meta http-equiv="refresh" content="0; url=/year/%s/welcome">\n  </head>\n</html>\n' "$YEAR" > root-index.html
+          echo "--- new root index.html:"
+          cat root-index.html
+
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry run: nothing changed. Re-run with 'apply' checked to make this change."
+            exit 0
+          fi
+
+          aws s3 cp root-index.html "s3://$BUCKET/index.html" --content-type text/html --cache-control "max-age=300"
+          aws cloudfront create-invalidation --distribution-id "$DIST_ID" --paths "/" "/index.html" --query 'Invalidation.Status'
+          echo "Done. $SITE/ should redirect to /year/$YEAR/welcome within a few minutes."
