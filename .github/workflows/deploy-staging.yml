@@ -3,7 +3,7 @@ name: Deploy Staging Site
 on:
   push:
     # build staging whenever someone pushes to default branch
-    branches: [vis2027, build-fix-attempt]
+    branches: [vis2027]
 
 env:
   BASE_PATH: "/year/2027" # we are ONLY deploying to this base path, do not add a trailing slash
@@ -59,19 +59,5 @@ jobs:
           aws cloudfront create-invalidation \
             --distribution-id ${{ env.CLOUDFRONT_DISTRIBUTION_ID }} \
             --paths "${{ env.BASE_PATH }}*"
-
-      - name: Dump CloudFront routing (read-only)
-        run: |
-          echo "=== distributions"
-          aws cloudfront list-distributions \
-            --query 'DistributionList.Items[].{Id:Id,Domains:Aliases.Items}' || true
-          echo "=== this distribution's config"
-          aws cloudfront get-distribution-config --id "$CLOUDFRONT_DISTRIBUTION_ID" \
-            --query 'DistributionConfig.{Origins:Origins.Items[].{Id:Id,Path:OriginPath},Default:DefaultCacheBehavior.{Target:TargetOriginId,Fn:FunctionAssociations,Lambda:LambdaFunctionAssociations},Behaviors:CacheBehaviors.Items[].{Path:PathPattern,Target:TargetOriginId,Fn:FunctionAssociations,Lambda:LambdaFunctionAssociations},Errors:CustomErrorResponses}' || true
-          echo "=== functions"
-          for F in $(aws cloudfront list-functions --query 'FunctionList.Items[].Name' --output text 2>/dev/null); do
-            echo "--- function $F"
-            aws cloudfront get-function --name "$F" --stage LIVE /tmp/fn.js >/dev/null && cat /tmp/fn.js
-          done
 
 # note there is no trailing slash between env.BASE_PATH and the *
