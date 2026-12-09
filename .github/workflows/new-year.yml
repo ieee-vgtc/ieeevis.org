@@ -1,0 +1,77 @@
+name: CloudFront - route a new year
+
+# Run by hand from the Actions tab. Adds /year/<new year>/* and /year/<new year>
+# rules to a CloudFront distribution by copying its existing /year/<old year>
+# rules, so the new year is served from the same bucket. With "apply" unchecked
+# it only prints what it would change.
+
+on:
+  workflow_dispatch:
+    inputs:
+      target:
+        description: "Which site"
+        type: choice
+        options: [staging, production]
+        default: staging
+      old_year:
+        description: "Year whose rules to copy"
+        default: "2026"
+      apply:
+        description: "Actually change CloudFront (leave unchecked for a dry run)"
+        type: boolean
+        default: false
+
+jobs:
+  route-year:
+    runs-on: ubuntu-latest
+    env:
+      AWS_PAGER: ""
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Configure AWS credentials
+        uses: aws-actions/configure-aws-credentials@v4
+        with:
+          aws-access-key-id: ${{ secrets.AWS_DEPLOY_KEY_ID }}
+          aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
+          aws-region: ${{ inputs.target == 'production' && secrets.AWS_REGION_PRODUCTION || secrets.AWS_REGION_STAGING }}
+
+      - name: Add the new year's rules
+        env:
+          DIST_ID: ${{ inputs.target == 'production' && secrets.AWS_DISTRIBUTION_ID_PRODUCTION || secrets.AWS_DISTRIBUTION_ID_STAGING }}
+          OLD: ${{ inputs.old_year }}
+          APPLY: ${{ inputs.apply }}
+        run: |
+          YEAR=$(node -p "require('./package.json').year")
+          echo "Copying /year/$OLD rules to /year/$YEAR (apply=$APPLY)"
+
+          aws cloudfront get-distribution-config --id "$DIST_ID" > current.json
+          ETAG=$(jq -r .ETag current.json)
+
+          jq --arg y "$YEAR" --arg old "$OLD" '
+            .DistributionConfig
+            | if any(.CacheBehaviors.Items[]; .PathPattern | startswith("/year/" + $y)) then error("already has rules for " + $y) else . end
+            | ([.CacheBehaviors.Items[] | select(.PathPattern == "/year/" + $old + "/*" or .PathPattern == "/year/" + $old)]) as $src
+            | if ($src | length) != 2 then error("expected 2 rules for " + $old + ", found \($src | length)") else . end
+            | .CacheBehaviors.Items = ($src | map(.PathPattern |= sub($old; $y))) + .CacheBehaviors.Items
+            | .CacheBehaviors.Quantity = (.CacheBehaviors.Items | length)
+          ' current.json > new.json
+
+          echo "--- rules before:"
+          jq -r '.DistributionConfig.CacheBehaviors.Items[] | "\(.PathPattern) -> \(.TargetOriginId)"' current.json
+          echo "--- rules after:"
+          jq -r '.CacheBehaviors.Items[] | "\(.PathPattern) -> \(.TargetOriginId)"' new.json
+          echo "--- full diff:"
+          diff <(jq -S .DistributionConfig current.json) <(jq -S . new.json) || true
+
+          if [ "$APPLY" != "true" ]; then
+            echo "Dry run: nothing changed. Re-run with 'apply' checked to make this change."
+            exit 0
+          fi
+
+          aws cloudfront update-distribution --id "$DIST_ID" --if-match "$ETAG" \
+            --distribution-config file://new.json \
+            --query 'Distribution.{Status:Status,LastModified:LastModifiedTime}'
+          echo "Submitted. CloudFront takes ~5 minutes to roll this out."
+          echo "To undo: delete the /year/$YEAR rules from this distribution."
