@@ -130,7 +130,7 @@
    "New to VIS?" link at the top of the registration page. */
 
 .callout-banner {
-  @apply bg-secondary text-white;
+  @apply bg-secondary text-black;
   padding: 1.25rem 1.5rem 1.5rem;
   margin-bottom: 2rem;
   clip-path: polygon(

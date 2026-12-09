@@ -21,7 +21,7 @@
 
 # ---------------------------------------------------------------------------
 blog:
-  display: true
+  display: false
   text: "Blog"
   url: "/blog/"
 
@@ -36,9 +36,10 @@ menu:
             columns:
               - heading: "Submit Your Work"
                 links:
-                  - text: "Papers"
-                    url: "/info/call-participation/call-for-participation"
-                    is_new: false
+                  - text: "No calls yet, check back soon"
+                  # - text: "Papers"
+                  #   url: "/info/call-participation/call-for-participation"
+                  #   is_new: false
                   # - text: "Short Papers"
                   #   url: "/info/call-participation/shortpapers"
                   #   is_new: false

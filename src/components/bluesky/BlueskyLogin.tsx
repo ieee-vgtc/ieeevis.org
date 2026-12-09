@@ -249,7 +249,7 @@ const bandStyle: CSSProperties = {
   padding: "0.7rem 0.9rem",
   borderTop: "1px solid var(--color-gray-300)",
   backgroundColor: "color-mix(in srgb, var(--color-accent) 8%, white)",
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
   fontSize: "0.9rem",
 };
 
@@ -286,13 +286,13 @@ const inputStyle: CSSProperties = {
 const buttonStyle: CSSProperties = {
   ...secondaryButtonStyle,
   border: "1px solid var(--color-gray-400)",
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
 };
 
 // The site's prose links carry a dashed border-bottom (.content a); this one
 // sits in a band, so it draws none.
 const viewLinkStyle: CSSProperties = {
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
   fontWeight: 600,
   textDecoration: "none",
   borderBottom: "none",

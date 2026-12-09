@@ -193,7 +193,7 @@ export default function Search({
               closeAndRestoreFocus();
             }
           }}
-          className="w-full rounded-full bg-white py-2 pl-8 pr-3 text-sm text-secondary placeholder-gray-400 outline-none ring-1 ring-primary-200 focus:ring-2 focus:ring-primary"
+          className="w-full rounded-full bg-white py-2 pl-8 pr-3 text-sm text-primary placeholder-gray-400 outline-none ring-1 ring-primary-200 focus:ring-2 focus:ring-primary"
         />
 
         {showDropdown && (
@@ -212,7 +212,7 @@ export default function Search({
                         rel="noopener noreferrer"
                         className="block px-4 py-3 hover:bg-gray-100"
                       >
-                        <strong className="block text-sm font-bold tracking-wide text-secondary">
+                        <strong className="block text-sm font-bold tracking-wide text-primary">
                           {link.text}{" "}
                           <i
                             className="material-icons align-middle text-sm!"
@@ -254,7 +254,7 @@ export default function Search({
                       href={withBaseURL(result.url)}
                       className="block px-4 py-3 hover:bg-gray-100"
                     >
-                      <strong className="block text-sm font-bold tracking-wide text-secondary">
+                      <strong className="block text-sm font-bold tracking-wide text-primary">
                         {result.meta.title ?? result.url}
                       </strong>
 

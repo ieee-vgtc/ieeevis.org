@@ -87,21 +87,21 @@ export default function AccountMenu() {
         {user ? (
           <>
             <span
-              className="flex size-9 flex-none items-center justify-center text-sm font-bold tracking-wide text-secondary"
+              className="flex size-9 flex-none items-center justify-center text-sm font-bold tracking-wide text-primary"
               aria-label={user.name || user.email || "Signed-in user"}
             >
               {initials}
             </span>
             <a
               href={`${siteBase()}/account/`}
-              className="inline-flex h-9 flex-1 items-center justify-center rounded-full border border-primary-200 bg-white px-4 font-display text-sm font-bold text-secondary hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
+              className="inline-flex h-9 flex-1 items-center justify-center rounded-full border border-primary-200 bg-white px-4 font-display text-sm font-bold text-primary hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
               aria-label={`Profile (${user.name || user.email || "signed-in user"})`}
             >
               Profile
             </a>
             <button
               type="button"
-              className="inline-flex h-9 flex-1 items-center justify-center rounded-full border border-primary-200 bg-white px-4 font-display text-sm font-bold text-secondary hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
+              className="inline-flex h-9 flex-1 items-center justify-center rounded-full border border-primary-200 bg-white px-4 font-display text-sm font-bold text-primary hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
               onClick={handleSignOut}
             >
               Sign out
@@ -110,7 +110,7 @@ export default function AccountMenu() {
         ) : user === null ? (
           <button
             type="button"
-            className="inline-flex h-9 flex-1 items-center justify-center rounded-full border border-primary-200 bg-white px-4 font-display text-sm font-bold text-secondary hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
+            className="inline-flex h-9 flex-1 items-center justify-center rounded-full border border-primary-200 bg-white px-4 font-display text-sm font-bold text-primary hover:bg-gray-100 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-secondary"
             onClick={handleSignIn}
           >
             Sign in
@@ -155,7 +155,7 @@ export default function AccountMenu() {
           id="account-panel"
           role="dialog"
           aria-label="Account"
-          className="absolute right-2 top-full z-50 hidden w-72 rounded-lg bg-white p-5 text-left text-secondary shadow-lg ring-1 ring-black/5 md:block lg:right-4"
+          className="absolute right-2 top-full z-50 hidden w-72 rounded-lg bg-white p-5 text-left text-primary shadow-lg ring-1 ring-black/5 md:block lg:right-4"
           onKeyDown={(event) => {
             if (event.key === "Escape") {
               closeAndRestoreFocus();
@@ -184,7 +184,7 @@ export default function AccountMenu() {
               </a>
               <button
                 type="button"
-                className="mt-4 inline-flex rounded bg-accent px-4 py-2 text-sm font-bold text-white hover:brightness-90"
+                className="mt-4 inline-flex rounded bg-accent px-4 py-2 text-sm font-bold text-black hover:brightness-90"
                 onClick={handleSignOut}
               >
                 Sign out
@@ -198,7 +198,7 @@ export default function AccountMenu() {
               </p>
               <button
                 type="button"
-                className="mt-4 inline-flex rounded bg-accent px-4 py-2 text-sm font-bold text-white hover:brightness-90"
+                className="mt-4 inline-flex rounded bg-accent px-4 py-2 text-sm font-bold text-black hover:brightness-90"
                 onClick={handleSignIn}
               >
                 Sign in

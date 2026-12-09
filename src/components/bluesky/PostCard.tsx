@@ -144,7 +144,7 @@ const authorBadgeStyle: CSSProperties = {
   padding: "0.05rem 0.45rem",
   borderRadius: "0.5rem",
   backgroundColor: "color-mix(in srgb, var(--color-accent) 12%, white)",
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
   fontWeight: 600,
   fontSize: "0.75rem",
   verticalAlign: "middle",
@@ -456,7 +456,10 @@ export default function PostCard({
               <a
                 href={permalink}
                 rel="noopener noreferrer"
-                style={{ color: "var(--color-accent)", textDecoration: "none" }}
+                style={{
+                  color: "var(--color-primary)",
+                  textDecoration: "none",
+                }}
                 target="_blank"
                 title={timeTitle}
               >
@@ -487,7 +490,7 @@ export default function PostCard({
               href={segment.uri}
               key={i}
               rel="noopener noreferrer nofollow ugc"
-              style={{ color: "var(--color-accent)" }}
+              style={{ color: "var(--color-primary)" }}
               target="_blank"
               title={segment.uri}
             >
