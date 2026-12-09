@@ -116,6 +116,6 @@ const promptStyle: CSSProperties = {
   border: "1px solid var(--color-primary-500)",
   borderRadius: "0.6rem",
   backgroundColor: "var(--color-accent-secondaryBackground)",
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
   fontSize: "0.88rem",
 };

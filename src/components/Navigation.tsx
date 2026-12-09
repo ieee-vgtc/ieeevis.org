@@ -33,7 +33,7 @@ export default function Navigation({
         <div className="logo--nav flex-none text-lg text-red-700 p-4 md:p-2 lg:p-4">
           <a href={withBaseURL(`/welcome`)}>
             <img
-              src={withBaseURL(`/assets/vis2027_logo_white.svg`)}
+              src={withBaseURL(`/assets/vis2027_logo_black.svg`)}
               alt="VIS 2027"
             />
           </a>
@@ -183,14 +183,14 @@ export default function Navigation({
 
                                         {link.is_external && (
                                           <span>
-                                            <i className="material-icons align-middle text-secondary !text-sm">
+                                            <i className="material-icons align-middle text-primary !text-sm">
                                               open_in_new
                                             </i>
                                           </span>
                                         )}
 
                                         {link.is_new && (
-                                          <span className="bg-accent-blue text-white text-sm mx-1 px-2 rounded-full">
+                                          <span className="bg-accent-blue text-black text-sm mx-1 px-2 rounded-full">
                                             New
                                           </span>
                                         )}

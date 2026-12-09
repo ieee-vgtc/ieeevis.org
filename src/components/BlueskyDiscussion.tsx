@@ -1477,7 +1477,7 @@ const blueskyLinkStyle: CSSProperties = {
   display: "inline-flex",
   alignItems: "center",
   gap: "0.4rem",
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
   fontSize: "0.85rem",
   fontWeight: 600,
   textDecoration: "none",

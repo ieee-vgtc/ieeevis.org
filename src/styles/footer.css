@@ -13,7 +13,7 @@
 }
 
 .footer li a {
-  @apply text-white border-b-0;
+  @apply text-black border-b-0;
 }
 
 .footer__header {
@@ -21,7 +21,7 @@
 }
 
 .footer__header::before {
-  @apply absolute border-2 rounded-full border-white;
+  @apply absolute border-2 rounded-full border-black;
   content: "";
   left: -10px;
   bottom: -4px;
@@ -38,7 +38,7 @@
 }
 
 .footer__header::after {
-  @apply absolute border-2 rounded-full border-white;
+  @apply absolute border-2 rounded-full border-black;
   content: "";
   right: -10px;
   bottom: -4px;
@@ -54,7 +54,7 @@
 }
 
 .footer__heading {
-  @apply uppercase font-bold text-white tracking-wider;
+  @apply uppercase font-bold text-black tracking-wider;
 }
 
 .footer__inline-link {

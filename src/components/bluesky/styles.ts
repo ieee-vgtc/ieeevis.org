@@ -42,7 +42,7 @@ export const textButtonStyle: CSSProperties = {
   border: "none",
   background: "none",
   padding: 0,
-  color: "var(--color-accent)",
+  color: "var(--color-primary)",
   cursor: "pointer",
   fontFamily: "inherit",
   fontSize: "0.82rem",
