@@ -52,7 +52,7 @@ and then **for each descriptor** select an expertise rating among four options:
 - **Competent:** I feel competent to give input as a reviewer on at least some topics covered by this descriptor. I understand and can discuss topics related to this descriptor. **(2 points)**
 - **Expert:** I am an expert in topics covered by this descriptor. I can provide guidance, troubleshoot and answer questions related to this descriptor or contexts where it is used. **(5 points)**
 
-Reviewers have a maximum of **TBD points** to distribute among descriptors.
+Reviewers have a maximum of **75 points** to distribute among descriptors.
 
 Reviewers can also specify **additional expertise descriptors** in provided text fields. These additional descriptors cannot be taken into account by the paper-matching algorithm and, therefore, will not be used to automatically recommend papers to a reviewer but paper chairs and PC members might take them into account for manual assignments from papers to reviewers and they will be used to collect data on future iterations of the descriptor set.
 

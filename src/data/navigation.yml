@@ -36,10 +36,9 @@ menu:
             columns:
               - heading: "Submit Your Work"
                 links:
-                  - text: "No calls yet, check back soon"
-                  # - text: "Papers"
-                  #   url: "/info/call-participation/call-for-participation"
-                  #   is_new: false
+                  - text: "Papers"
+                    url: "/info/call-participation/call-for-participation"
+                    is_new: false
                   # - text: "Short Papers"
                   #   url: "/info/call-participation/shortpapers"
                   #   is_new: false
