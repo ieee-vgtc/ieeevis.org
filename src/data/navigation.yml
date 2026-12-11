@@ -36,10 +36,9 @@ menu:
             columns:
               - heading: "Submit Your Work"
                 links:
-                  - text: "No calls yet, check back soon"
-                  # - text: "Papers"
-                  #   url: "/info/call-participation/call-for-participation"
-                  #   is_new: false
+                  - text: "Papers"
+                    url: "/info/call-participation/call-for-participation"
+                    is_new: false
                   # - text: "Short Papers"
                   #   url: "/info/call-participation/shortpapers"
                   #   is_new: false
@@ -79,27 +78,27 @@ menu:
                     url: "https://tc.computer.org/vgtc/publications/journal/"
                     is_new: false
                     is_external: true
-                  - text: "Submission Keywords"
-                    url: "/info/call-participation/paper-keywords"
+                  - text: "Reviewer Expertise Descriptors"
+                    url: "/info/call-participation/reviewer-expertise-descriptors"
                     is_new: false
                   - text: "Partnerships"
                     url: "/info/call-participation/partnerships"
                     is_new: false
-                  - text: "Open Practices"
-                    url: "/info/open-practices/open-practices"
-                    is_new: false
-                  - text: "Review Instructions"
-                    url: "/info/call-participation/review-instructions"
-                    is_new: false
-                  - text: "Junior Reviewer Guide"
-                    url: "/info/call-participation/junior-reviewer-guide"
-                    is_new: false
-                  # - text: "Preparing Your Talk"
-                  #   url: "/info/presenter-information/talk-guide"
-                  #   is_new: false
-          #       - text: "Virtual Presentations"
-          #         url: "/info/presenter-information/presenting-virtually"
-          #         is_new: false
+          #        - text: "Open Practices"
+          #          url: "/info/open-practices/open-practices"
+          #          is_new: false
+          #        - text: "Review Instructions"
+          #          url: "/info/call-participation/review-instructions"
+          #          is_new: false
+          #        - text: "Junior Reviewer Guide"
+          #          url: "/info/call-participation/junior-reviewer-guide"
+          #          is_new: false
+          #        - text: "Preparing Your Talk"
+          #          url: "/info/presenter-information/talk-guide"
+          #          is_new: false
+          #        - text: "Virtual Presentations"
+          #          url: "/info/presenter-information/presenting-virtually"
+          #          is_new: false
       - subsections:
           - heading: "Get Involved"
             columns:

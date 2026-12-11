@@ -1,6 +1,6 @@
 ---
-title: VIS Paper Submission Keywords
-description: Explore IEEE VIS paper submission keywords to accurately classify your research. Ensure your paper is reviewed by the right area and experts.
+title: VIS Reviewer Expertise Descriptors
+description: Explore IEEE VIS paper submission reviewer expertise descriptors to accurately classify your research. Ensure your paper is reviewed by the right area and experts.
 layout: /src/layouts/PageLayout.astro
 active_nav: "Contribute"
 sidebar: call-for-participation
@@ -11,52 +11,54 @@ contact: papers@ieeevis.org
 
 - [Summary](#summary)
 - [History](#history)
-- [Keyword Use](#keyword-use)
-- [Keywords](#keywords)
+- [Descriptor Use](#descriptor-use)
+- [Descriptor](#descriptors)
 
 ## Summary
 
-- This document describes the keywords used by IEEE VIS since 2020 for the submission process
-- Keywords are meant to support matching of papers to reviewers
-- Authors should use keywords differently than in years before 2020:
-  - Authors **should** check keywords to **indicate expertise** required to review their submitted paper.
-  - They **should NOT** check all keywords necessary to describe the content of their submitted paper.
-- Reviewers use the keywords to rate their expertise, as in the years before.
+- This document describes the reviewer expertise descriptors (previously known as "keywords") used by IEEE VIS since 2020 for the submission process
+- Descriptors are meant to support matching of papers to reviewers
+- Authors should use descriptors differently than in years before 2020:
+  - Authors **should** check descriptors to **indicate expertise** required to review their submitted paper.
+  - They **should NOT** check all descriptors necessary to describe the content of their submitted paper.
+- Reviewers use the descriptors to rate their expertise, as in the years before. **New for 2027:** this year there is a maximum number of points that can be allocated to ensure reviewers select the most meaningful descriptors.
 
-## Keyword Use
+## Descriptor Use
 
-Keywords in the paper submission and review system (PCS) are meant to help match papers to the most appropriate reviewers. Without going into the technical detail, there is an algorithm that tries to suggest reviewers for papers based on the expertise reviewers provided for keywords and based on the keywords selected for each paper. Below we give advice on how keywords should be used by authors and reviewers to ensure the best matches.
+Descriptors in the paper submission and review system (PCS) are meant to help match papers to the most appropriate reviewers. PCS uses an algorithm that tries to suggest reviewers for papers based on the expertise descriptors reviewers provided and based on the descriptors selected for each paper. Below we give advice on how descriptors should be used by authors and reviewers to ensure the best matches.
 
 ### For authors
 
-When submitting a paper in the submission system, the corresponding author will have to select keywords to describe the expertise required to review their paper. Note that this is a change from the keyword usage pre-2020 where authors were asked to describe the content of their paper. Instead, authors should imagine that the list of keywords is preceded by the following phrase:
+When submitting a paper in the submission system, the corresponding author will have to select descriptors to describe the expertise required to review their paper. Note that this is a change from the descriptor usage pre-2020 where authors were asked to describe the content of their paper. Instead, authors should imagine that the list of descriptors is preceded by the following phrase:
 
 _“A reviewer judging my work should have expertise related to…”_
 
-Authors can choose **any number of keywords** to define required expertise. Keywords can also be combined to describe a specific required expertise (see examples below).
+Authors can choose **any number of descriptors** to define required expertise. Descriptors can also be combined to describe a specific required expertise (see examples below).
 
-Authors can also provide **additional keywords** in using the available text fields. These additional keywords cannot be taken into account to recommend a paper automatically to potential reviewers with the selected expertise but they might be used during manual assignments and will be used to collect data for future iterations on the keyword set.
+Authors can also provide **additional descriptors** in using the available text fields. These additional descriptors cannot be taken into account to recommend a paper automatically to potential reviewers with the selected expertise but they might be used during manual assignments and will be used to collect data for future iterations on the descriptor set.
 
-For junior authors we strongly suggest consulting with their advisor about the most appropriate keywords to choose.
+For junior authors we strongly suggest consulting with their advisor about the most appropriate descriptors to choose.
 
 ### For reviewers
 
-A reviewer should imagine preceding each keyword by the phrase:
+A reviewer should imagine preceding each descriptor by the phrase:
 
-_“I have the following level of expertise related to…”_
+_“I have the following level of expertise related to...”_
 
-and then **for each keyword** select an expertise rating among four options:
+and then **for each descriptor** select an expertise rating among four options:
 
-- **None:** I have not published on or read enough papers related to the keyword to feel comfortable giving advice as a reviewer.
-- **Limited:** I have limited experience and knowledge related to the keyword. I can give some advice as a reviewer but not about specific details.
-- **Competent:** I feel competent to give input as a reviewer on at least some topics covered by this keyword. I understand and can discuss topics related to this keyword.
-- **Expert:** I am an expert in topics covered by this keyword. I can provide guidance, troubleshoot and answer questions related to this keyword or contexts where it is used.
+- **None:** I have not published on or read enough papers related to the descriptor to feel comfortable giving advice as a reviewer. **(0 points)**
+- **Limited:** I have limited experience and knowledge related to the descriptor. I can give some advice as a reviewer but not about specific details. **(1 point)**
+- **Competent:** I feel competent to give input as a reviewer on at least some topics covered by this descriptor. I understand and can discuss topics related to this descriptor. **(2 points)**
+- **Expert:** I am an expert in topics covered by this descriptor. I can provide guidance, troubleshoot and answer questions related to this descriptor or contexts where it is used. **(5 points)**
 
-Reviewers can also specify **additional expertise keywords** in provided text fields. These additional keywords cannot be taken into account by the paper-matching algorithm and, therefore, will not be used to automatically recommend papers to a reviewer but paper chairs and PC members might take them into account for manual assignments from papers to reviewers and they will be used to collect data on future iterations of the keyword set.
+Reviewers have a maximum of **75 points** to distribute among descriptors.
 
-## Keywords
+Reviewers can also specify **additional expertise descriptors** in provided text fields. These additional descriptors cannot be taken into account by the paper-matching algorithm and, therefore, will not be used to automatically recommend papers to a reviewer but paper chairs and PC members might take them into account for manual assignments from papers to reviewers and they will be used to collect data on future iterations of the descriptor set.
 
-Following is the complete list of keywords with a description for each keyword:
+## Descriptors
+
+Following is the complete list of descriptors with a description for each:
 
 ### Data Types and Their Use in Visualization and Visual Analytics
 

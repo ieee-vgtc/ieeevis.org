@@ -43,15 +43,15 @@ intro_section:
 
 All deadlines are at 11:59pm (23:59) AoE **Anywhere on Earth [(AoE)](https://time.is/Anywhere_on_Earth)**.
 
-| Submission activity                                                                                                                            | Date           |
-| ---------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [Abstract submission (MANDATORY)](https://new.precisionconference.com/vgtc)                                                                    | March 21, 2027 |
-| [Paper submission](https://new.precisionconference.com/vgtc)                                                                                   | March 31, 2027 |
-| [Supplementary Materials submission](https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines/#supplemental-material) | April 7, 2027  |
-| Notification of results of first review cycle                                                                                                  | June 6, 2027   |
-| Paper submission for second review cycle                                                                                                       | July 1, 2027   |
-| Final notification                                                                                                                             | July 15, 2027  |
-| Camera-ready copy                                                                                                                              | August 8, 2027 |
+| Submission activity                                                                                                                           | Date           |
+| --------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
+| [Abstract submission (MANDATORY)](https://new.precisionconference.com/vgtc)                                                                   | March 21, 2027 |
+| [Paper submission](https://new.precisionconference.com/vgtc)                                                                                  | March 31, 2027 |
+| [Supplementary Materials submission](https://ieeevis.org/year/2027/info/call-participation/paper-submission-guidelines#supplemental-material) | April 7, 2027  |
+| Notification of results of first review cycle                                                                                                 | June 6, 2027   |
+| Paper submission for second review cycle                                                                                                      | July 1, 2027   |
+| Final notification                                                                                                                            | July 15, 2027  |
+| Camera-ready copy                                                                                                                             | August 8, 2027 |
 
 <!---
 {% include alert.html
@@ -62,15 +62,22 @@ All deadlines are at 11:59pm (23:59) AoE **Anywhere on Earth [(AoE)](https://tim
 %}
  --->
 
-## Submission Guidelines and Reviewing Criteria
+## Overview and Reviewing Criteria
 
 As the leading academic event on visualization research, IEEE VIS expects important, impactful, and potentially transformative contributions. Submissions will be judged on their scientific quality and novelty, potential impact, degree to which the evidence supports the findings, appropriateness of methodology, and the research process followed. After the initial notification of review results, selected papers are only conditionally accepted and will undergo a full revision and review cycle: only papers that improve according to the required changes will be accepted after the second round review.
 
+Accepted full length papers at IEEE VIS will be published in IEEE Transactions on Visualization and Computer Graphics (TVCG) through our [partnership agreement](/year/2027/info/call-participation/partnerships).
+
+IEEE VIS follows an [area model](/year/2027/info/call-participation/area-model), and thus a paper for IEEE VIS should be submitted to one of six areas.
+When preparing your submission, please make sure that you carefully read and adhere to the [paper submission guidelines](/year/2027/info/call-participation/paper-submission-guidelines). All papers submitted must utilize the [TVCG Journal Track template](https://tc.computer.org/vgtc/publications/journal/).
+
+<!---
 IEEE VIS 2027 also features a separate short papers track. You can find more information in the [call for participation for short papers](/year/2027/info/call-participation/shortpapers).
 
-When preparing your submission, please make sure that you carefully read and adhere to the [paper submission guidelines](/year/2027/info/call-participation/paper-submission-guidelines). [Link to submission template](https://tc.computer.org/vgtc/publications/journal/)
-
 Reviewers should be familiar with the [guidelines for reviewing papers for VIS](/year/2027/info/call-participation/review-instructions).
+--->
+
+<!---
 
 ## Accessibility
 
@@ -82,4 +89,12 @@ Visualization research is best communicated and acted on if it is freely accessi
 
 [VIS Open Practices Guidelines](/year/2027/info/open-practices/open-practices).
 
-Email: [opc@ieeevis.org](mailto:opc@ieeevis.org)
+-->
+
+## Overall Papers Chairs
+
+For any questions or inquiries, email: [opc@ieeevis.org](mailto:opc@ieeevis.org)
+
+- Alex Endert, _Georgia Institute of Technology_
+- Tobias Isenberg, _Inria_
+- Joshua A. Levine, _University of Utah_
