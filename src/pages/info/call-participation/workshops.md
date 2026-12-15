@@ -13,9 +13,9 @@ We solicit proposals for in-person workshops related to all areas of visualizati
 
 ## Important Dates
 
-- Proposal Submission **Thursday, February 26, 2027**
-- Notification **Thursday March 26, 2027**
-- Final Submission of Summaries **Thursday July 30, 2027**
+- Proposal Submission **Thursday, February 25, 2027**
+- Notification **Friday April 2, 2027**
+- Final Submission of Summaries **Thursday July 29, 2027**
 
 All deadlines are at 11:59pm (23:59) AoE **Anywhere on Earth [(AoE)](https://time.is/Anywhere_on_Earth)**.
 
