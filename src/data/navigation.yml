@@ -38,7 +38,7 @@ menu:
                 links:
                   - text: "Papers"
                     url: "/info/call-participation/call-for-participation"
-                    is_new: false
+                    is_new: true
                   # - text: "Short Papers"
                   #   url: "/info/call-participation/shortpapers"
                   #   is_new: false
@@ -51,9 +51,9 @@ menu:
                   # - text: "Tutorials"
                   #   url: "/info/call-participation/tutorials"
                   #   is_new: false
-                  # - text: "Workshop Proposals"
-                  #   url: "/info/call-participation/workshops"
-                  #   is_new: false
+                  - text: "Workshop Proposals"
+                    url: "/info/call-participation/workshops"
+                    is_new: true
                   # - text: "Workshop Papers"
                   #   url: "/info/program/workshops"
                   #   is_new: false
