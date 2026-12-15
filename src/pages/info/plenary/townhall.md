@@ -1,6 +1,6 @@
 ---
 title: IEEE Vis Townhall
-description: "Join the IEEE VIS 2026 Townhall Meeting to hear priorities from the VSC, VEC, and ReVISe chairs and share your feedback with them."
+description: "Join the IEEE VIS 2027 Townhall Meeting to hear priorities from the VSC, VEC, and ReVISe chairs and share your feedback with them."
 layout: /src/layouts/PageLayout.astro
 contact: vec@ieeevis.org
 active_nav: Program
@@ -8,10 +8,10 @@ active_nav: Program
 
 As part of IEEE VIS's ongoing efforts to engage with our community, the IEEE VIS governance bodies are seeking feedback from the VIS community!
 
-### VIS 2026 Townhall Meeting
+### VIS 2027 Townhall Meeting
 
-Join us at the **Townhall Meeting** and learn more about what the IEEE VIS governing bodies took on as priorities for VIS 2026.
-Suggest priorities for the IEEE VIS governing bodies to address as we move towards VIS 2026.
+Join us at the **Townhall Meeting** and learn more about what the IEEE VIS governing bodies took on as priorities for VIS 2027.
+Suggest priorities for the IEEE VIS governing bodies to address as we move towards VIS 2027.
 
 **All members of the VIS community are welcome!**
 

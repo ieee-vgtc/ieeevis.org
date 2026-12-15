@@ -1,25 +1,25 @@
 ---
 title: Workshops - Call For Participation
-description: Participate in IEEE VIS 2026 Workshops. Find the Call for Participation, topics, submission guidelines, and important deadlines for interactive sessions.
+description: Participate in IEEE VIS 2027 Workshops. Find the Call for Participation, topics, submission guidelines, and important deadlines for interactive sessions.
 layout: /src/layouts/PageLayout.astro
 active_nav: "Contribute"
 sidebar: call-for-participation
 contact: workshops@ieeevis.org
 ---
 
-_Are you looking for the list of workshops? If so, [go here](/year/2026/info/program/workshops/)._
+_Are you looking for the list of workshops? If so, [go here](/year/2027/info/program/workshops/)._
 
 We solicit proposals for in-person workshops related to all areas of visualization. They provide a forum for IEEE VIS for participants to advance cutting-edge research concerns, foster a community around emerging topics, engage experts in the field, disseminate work in progress, and promote new ideas. Workshops at IEEE VIS are free to attend by all registered attendees; “invitation only” workshops will not be approved.
 
 ## Important Dates
 
-- Proposal Submission **Thursday, February 26, 2026**
-- Notification **Thursday March 26, 2026**
-- Final Submission of Summaries **Thursday July 30, 2026**
+- Proposal Submission **Thursday, February 26, 2027**
+- Notification **Thursday March 26, 2027**
+- Final Submission of Summaries **Thursday July 30, 2027**
 
 All deadlines are at 11:59pm (23:59) AoE **Anywhere on Earth [(AoE)](https://time.is/Anywhere_on_Earth)**.
 
-**Note on symposia:** Similar to 2025, symposia and workshops will follow a common submission and competitive selection process. This decision stems from the fact that symposia held in previous years did not meet [the criteria outlined by IEEE for qualifying as a Symposium](/year/2026/governance/coordination) (IEEE makes a distinction between symposia and workshops based on both size and publication policy. Symposia are expected to have at least 100 attendees, and are required to publish proceedings). As such, this CfP refers to all submissions as ‘workshops’. This decision may be revisited in subsequent years. **Please note that the 2026 program is one day shorter than in previous years**, so additional schedule requests will be difficult to accommodate and workshop submissions will likely be competitive.
+**Note on symposia:** Similar to 2025, symposia and workshops will follow a common submission and competitive selection process. This decision stems from the fact that symposia held in previous years did not meet [the criteria outlined by IEEE for qualifying as a Symposium](/year/2027/governance/coordination) (IEEE makes a distinction between symposia and workshops based on both size and publication policy. Symposia are expected to have at least 100 attendees, and are required to publish proceedings). As such, this CfP refers to all submissions as ‘workshops’. This decision may be revisited in subsequent years. **Please note that the 2027 program is one day shorter than in previous years**, so additional schedule requests will be difficult to accommodate and workshop submissions will likely be competitive.
 
 ## Workshops should accomplish one or more of the following:
 
@@ -58,9 +58,9 @@ Workshop proposals should include:
 
 - the number of poster slots requested, if the workshop intends to feature posters, and
 
-- the proposed dates for the call for participation, author notification, and camera-ready deadlines (author notification must be prior to the early registration deadline for IEEE VIS; for inclusion of materials on IEEE Xplore and/or the downloadable proceedings, the camera-ready deadline must be prior to **August 19, 2026**).
+- the proposed dates for the call for participation, author notification, and camera-ready deadlines (author notification must be prior to the early registration deadline for IEEE VIS; for inclusion of materials on IEEE Xplore and/or the downloadable proceedings, the camera-ready deadline must be prior to **August 19, 2027**).
 
-Because the number of workshop time slots is unusually limited for 2026, we will be planning for nearly all accepted workshops to be half-day events. That being said, we will still consider well-reasoned full-day requests. **Please note that the 2026 program is one day shorter than in previous years**, so full-day requests will face additional rigorous scrutiny to justify their addition to the 2026 program.
+Because the number of workshop time slots is unusually limited for 2027, we will be planning for nearly all accepted workshops to be half-day events. That being said, we will still consider well-reasoned full-day requests. **Please note that the 2027 program is one day shorter than in previous years**, so full-day requests will face additional rigorous scrutiny to justify their addition to the 2027 program.
 
 **The proposal should not exceed four pages.** Please visit [VGTC website](https://tc.computer.org/vgtc/publications/conference) for formatting details and submit via [PCS](https://new.precisionconference.com/vgtc).
 We encourage the use of the LaTeX template which can be accessed and copied from [Overleaf](https://www.overleaf.com/latex/templates/2026-ieee-vis-workshop-proposal-your-workshop-title/pgmbkszvxnbm).
@@ -146,15 +146,15 @@ The workshop organizers will receive the following support from the VIS conferen
 - room and AV support suitable for around 100 attendees,
 - food and beverages for attendees: coffee breaks throughout the day, space in the poster display area, if requested (from limited pool set aside for standard workshops; available space depends on the specifics of the venue; early requests given priority over late requests),
 - PCS (Precision Conference Solutions) support for managing submissions and the review process,
-- inclusion of the workshop materials or proceedings in the downloadable conference proceedings for dissemination to attendees of the conference and/or in IEEE Xplore, if requested (materials must be provided by August 19, 2026),
+- inclusion of the workshop materials or proceedings in the downloadable conference proceedings for dissemination to attendees of the conference and/or in IEEE Xplore, if requested (materials must be provided by August 19, 2027),
 - IEEE Xplore Digital Library publication of the workshop proceedings, if requested (considered archival).
 
-Please check the conference website for upcoming information concerning available funds for special purposes, such as supporting diversity. If the requirements of the workshop exceed this default support, the workshop organizers are expected to coordinate with the workshop chairs and possibly raise funds to support the workshop activities. Fundraising plans must be discussed with the workshop and supporters chairs prior to contacting any potential funder. For more information, see the guidelines for [Financial and Coordination Policies for IEEE VIS](/year/2026/governance/coordination).
+Please check the conference website for upcoming information concerning available funds for special purposes, such as supporting diversity. If the requirements of the workshop exceed this default support, the workshop organizers are expected to coordinate with the workshop chairs and possibly raise funds to support the workshop activities. Fundraising plans must be discussed with the workshop and supporters chairs prior to contacting any potential funder. For more information, see the guidelines for [Financial and Coordination Policies for IEEE VIS](/year/2027/governance/coordination).
 
 Note that each workshop participant will need to register to attend the IEEE VIS conference.
 
 ## Workshop Chairs
 
-- Anamaria Crisan, _University of Waterloo, Canada_
+- Tim Gerrits, _University of Münster, Germany_
 - Leilani Battle, _University of Washington, USA_
-- Tim Gerrits, _RWTH Aachen University, Germany_
+- Alex Kale, _University of Chicago, USA_

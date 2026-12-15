@@ -120,7 +120,6 @@ If you have followed the above steps, your final documents should be accessible.
 ### Accessibility Chairs
 
 - Sandra Bae _University of Arizona_
-- Ab Mosca _Smith College_
-- Jonathon Zong _University of Colorado, Boulder_
+- Mahmood Jasim _Louisiana State University_
 
 _Email: [inclusivity_accessibility@ieeevis.org](mailto:inclusivity_accessibility@ieeevis.org)_

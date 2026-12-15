@@ -27,7 +27,7 @@ Submissions should aim to start a meaningful and well-informed discussion about 
 
 - 1 page abstract (not including references) in the [VGTC conference two-column format](https://tc.computer.org/vgtc/publications/conference/).
 - Single-authored encouraged but not required. Not-anonymous, so please include the author’s name and affiliation(s) as part of the submission.
-- Please submit your VISion through [PCS (IEEE VIS Visions)](https://new.precisionconference.com/). After logging into PCS, start your submission by selecting “VGTC \> VIS 2026 \> VIS VISions 2026”.
+- Please submit your VISion through [PCS (IEEE VIS Visions)](https://new.precisionconference.com/). After logging into PCS, start your submission by selecting “VGTC \> VIS 2027 \> VIS VISions 2027”.
 - Non-archival. Ideas presented as a VISion can be resubmitted as a full paper in subsequent years.
 - VISion abstracts (but not the presentation slides) will be included as part of the conference proceedings.
 
@@ -35,13 +35,13 @@ Submissions should aim to start a meaningful and well-informed discussion about 
 
 | Event                    | Date                      |
 | :----------------------- | :------------------------ |
-| Submission deadline      | Friday, July 31st, 2026   |
-| Acceptance notification  | Friday, August 14th, 2026 |
-| Camera-ready version due | Friday, August 21st, 2026 |
+| Submission deadline      | Friday, July 31st, 2027   |
+| Acceptance notification  | Friday, August 14th, 2027 |
+| Camera-ready version due | Friday, August 21st, 2027 |
 
 ## **Selection Process**
 
-VISions will be curated by the VIS 2026 General Chairs. Thus, this process will be substantially less rigorous than paper review, and will not include an author’s response or conditional acceptance—i.e., authors will not receive any formal feedback other than the selection decision.
+VISions will be curated by the VIS 2027 General Chairs. Thus, this process will be substantially less rigorous than paper review, and will not include an author’s response or conditional acceptance—i.e., authors will not receive any formal feedback other than the selection decision.
 
 Up to two speakers will be selected.
 

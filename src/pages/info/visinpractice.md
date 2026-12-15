@@ -10,13 +10,13 @@ active_nav: Events & Community
 
 <!-- ---------------------------------------------------------------------------------- -->
 
-## VisInPractice 2026
+## VisInPractice 2027
 
 This year, VisInPractice sessions will be spead throughout the conference week and will include a series of practitioner-led talks as well as paper sessions with presentations that are highly relevant for practitioners.
 
 <!-- ---------------------------------------------------------------------------------- -->
 
-### VisInPractice Events 2026
+### VisInPractice Events 2027
 
 The following events are organized by the VisInPractice team.
 
@@ -55,7 +55,7 @@ We invited the following respective members from our community:
 
 <!-- ---------------------------------------------------------------------------------- -->
 
-### VisInPractice Recommendations 2026
+### VisInPractice Recommendations 2027
 
 The following events at VIS are recommended for practitioners.
 
@@ -82,7 +82,7 @@ The following events at VIS are recommended for practitioners.
 
 <!-- ---------------------------------------------------------------------------------- -->
 
-## The VisInPractice 2026 Team
+## The VisInPractice 2027 Team
 
 - Chris Bryan, _Arizona State University_
 - Arjun Srinivasan, _Tableau Research_

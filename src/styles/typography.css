@@ -61,7 +61,7 @@ em {
 }
 
 .link--green {
-  @apply text-secondary;
+  @apply text-primary;
 }
 
 a.link--arrow {
@@ -109,7 +109,7 @@ p {
 .content ul li::before {
   content: "\25e6";
   left: -1rem;
-  @apply absolute text-secondary;
+  @apply absolute text-primary;
 }
 
 .content ol {

@@ -65,7 +65,7 @@
 
 @variant md {
   .program-nav {
-    @apply bg-accent border-0;
+    @apply bg-accent border-0 text-black;
     @apply relative;
     visibility: visible;
     top: 0px;
@@ -133,7 +133,7 @@
   cursor: pointer;
   text-align: left;
   width: 100%;
-  @apply text-secondary;
+  @apply text-primary;
 }
 
 @variant md {
@@ -296,7 +296,7 @@
 }
 
 .dropdown li a {
-  @apply text-secondary font-bold tracking-wide;
+  @apply text-primary font-bold tracking-wide;
 }
 
 .dropdown li a.dropdown__disabled {

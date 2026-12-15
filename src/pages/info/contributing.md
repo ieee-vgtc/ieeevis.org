@@ -61,33 +61,33 @@ Here's a video that illustrates the same process described in the text below:
 
 <video width="480" controls style="width:100%;">
 <source
-  src="https://ieeevis.org/year/2026/assets/contributing/pull-request-tutorial-web.mp4"
+  src="https://ieeevis.org/year/2027/assets/contributing/pull-request-tutorial-web.mp4"
   type="video/mp4">
 </video>
 <br/>
 
 The _easiest_ way to suggest a change is to go on the bottom of the page you want to change and click on “file a bug”. You will be taken to the GitHub website where you can describe the problem, and web@ will get a notification when the bug is filed.
 
-If you are an organization member, the _best_ way to suggest a change is to go on the bottom of the page you want to change and click on "suggest a fix". You can even go to a webpage that hasn't been created yet (like [http://ieeevis.org/year/2026/hellothere](http://ieeevis.org/year/2026/hellothere)) and click on the link for making a new page. You will be taken to GitHub to make your edits.
+If you are an organization member, the _best_ way to suggest a change is to go on the bottom of the page you want to change and click on "suggest a fix". You can even go to a webpage that hasn't been created yet (like [http://ieeevis.org/year/2027/hellothere](http://ieeevis.org/year/2027/hellothere)) and click on the link for making a new page. You will be taken to GitHub to make your edits.
 
 To continue, you will be asked to log in to a GitHub account. After you do so, you will be shown an interface that looks like this:
 
-<img src="https://ieeevis.org/year/2026/assets/contributing/instructions-1.jpg" style="width: 100%;border:1px solid gray;">
+<img src="https://ieeevis.org/year/2027/assets/contributing/instructions-1.jpg" style="width: 100%;border:1px solid gray;">
 <br/>
 
 After you’re done making the edits, click Commit Changes and create a new branch:
 
-<img src="https://ieeevis.org/year/2026/assets/contributing/instructions-2.jpg" style="width: 100%;border:1px solid gray;">
+<img src="https://ieeevis.org/year/2027/assets/contributing/instructions-2.jpg" style="width: 100%;border:1px solid gray;">
 <br/>
 
 After you click on "Propose file change", you’ll be taken to something that looks like this, where you can click on "Create Pull Request":
 
-<img src="https://ieeevis.org/year/2026/assets/contributing/instructions-3.jpg" style="width: 100%;border:1px solid gray;">
+<img src="https://ieeevis.org/year/2027/assets/contributing/instructions-3.jpg" style="width: 100%;border:1px solid gray;">
 <br/>
 
 After you click on that, web gets both a bug report and a proposed change:
 
-<img src="https://ieeevis.org/year/2026/assets/contributing/instructions-4.jpg" style="width: 100%;border:1px solid gray;">
+<img src="https://ieeevis.org/year/2027/assets/contributing/instructions-4.jpg" style="width: 100%;border:1px solid gray;">
 <br/>
 
 If the change is simple, we’ll simply say "OK". If the change requires reviewers, we can ask for people to comment on the thread. After everyone says OK, we merge the change and then we will be able to push it to staging.ieeevis.org. All PRs are automatically built to the staging website; [you can take a look at the history of deploy actions](https://github.com/ieee-vgtc/ieeevis.org/actions).
@@ -100,17 +100,17 @@ During non-conference times, web will ask core to approve changes to go to produ
 
 ## Where are the current files?
 
-Here is an example link for the [2026 paper CFP page](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2026/src/pages/info/call-participation/call-for-participation.md).
-Other URLs are available in similar places: [shortpapers](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2026/src/pages/info/call-participation/shortpapers.md), [posters](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2026/src/pages/info/call-participation/posters.md), [panels](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2026/src/pages/info/call-participation/panels.md).
+Here is an example link for the [2027 paper CFP page](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2027/src/pages/info/call-participation/call-for-participation.md).
+Other URLs are available in similar places: [shortpapers](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2027/src/pages/info/call-participation/shortpapers.md), [posters](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2027/src/pages/info/call-participation/posters.md), [panels](https://github.com/ieee-vgtc/ieeevis.org/blob/vis2027/src/pages/info/call-participation/panels.md).
 
 Note how the URL on GitHub corresponds to the URL on the website.
 
-- GitHub: <https://github.com/ieee-vgtc/ieeevis.org/blob/vis2026/src/pages/info/call-participation/call-for-participation.md>
-- Website: <https://ieeevis.org/year/2026/info/call-participation/call-for-participation>
+- GitHub: <https://github.com/ieee-vgtc/ieeevis.org/blob/vis2027/src/pages/info/call-participation/call-for-participation.md>
+- Website: <https://ieeevis.org/year/2027/info/call-participation/call-for-participation>
 
-(replace `https://github.com/ieee-vgtc/ieeevis.org/blob/vis2026/src/pages` with `https://ieeevis.org/year/2026` and remove the `.md` extension).
+(replace `https://github.com/ieee-vgtc/ieeevis.org/blob/vis2027/src/pages` with `https://ieeevis.org/year/2027` and remove the `.md` extension).
 
-Generally, we copy over all content from the previous year to the current year's branch. If a corresponding page exists in the previous year, chances are that it exists in the current year, even though it might not be reachable through the navigation bar. For example, you can change "2025" to "2026" to find and edit a file to in the current year's branch if it exists.
+Generally, we copy over all content from the previous year to the current year's branch. If a corresponding page exists in the previous year, chances are that it exists in the current year, even though it might not be reachable through the navigation bar. For example, you can change "2026" to "2027" to find and edit a file to in the current year's branch if it exists.
 
 ## Building the website locally
 
@@ -118,7 +118,7 @@ If you'd like, you can build the website locally and make edits there. Here are 
 
 1. Fork the repository using the button in the GitHub interface (from [ieee-vgtc/ieeevis.org](https://github.com/ieee-vgtc/ieeevis.org)).
 2. Clone your fork: e.g., `git clone git@github.com:yelper/ieeevis.org.git`
-3. Checkout the current year: e.g., `git checkout vis2026`
+3. Checkout the current year: e.g., `git checkout vis2027`
 4. Obtain dependencies: `npm install`
 5. Run the site locally: `npm run dev`.
 6. Make changes to the site
@@ -128,12 +128,12 @@ If you'd like, you can build the website locally and make edits there. Here are 
 
 If you cloned [ieee-vgtc/ieeevis.org](https://github.com/ieee-vgtc/ieeevis.org) directly, you will not have permissions to push commits to the repository, you'll get an authentication failure message from GitHub. Delete your local repo copy, fork the repository on GitHub, and clone that instead.
 
-Finally, you can request a PR from your fork to the current branch of the upstream [ieee-vgtc/ieeevis.org](https://github.com/ieee-vgtc/ieeevis.org) repository (e.g., "ieee-vgtc/ieeevis.org:vis2026" from "yelper/ieeevis.org:master").
+Finally, you can request a PR from your fork to the current branch of the upstream [ieee-vgtc/ieeevis.org](https://github.com/ieee-vgtc/ieeevis.org) repository (e.g., "ieee-vgtc/ieeevis.org:vis2027" from "yelper/ieeevis.org:master").
 
 ## How to compare staging and production files
 
-Unfortunately, there's not really an automatic link that does this for us. To compare to change for 2026 (for example), take [the latest release tag](https://github.com/ieee-vgtc/ieeevis.org/releases) and compare it to the current branch name.
+Unfortunately, there's not really an automatic link that does this for us. To compare to change for 2027 (for example), take [the latest release tag](https://github.com/ieee-vgtc/ieeevis.org/releases) and compare it to the current branch name.
 
-For example, as of this writing, the active branch is `vis2026` and [the latest release](https://github.com/ieee-vgtc/ieeevis.org/releases) is `v2026.1.5`. To see what isn't yet on production, navigate to <https://github.com/ieee-vgtc/ieeevis.org/compare/v2026.1.5...vis2026>.
+For example, as of this writing, the active branch is `vis2027` and [the latest release](https://github.com/ieee-vgtc/ieeevis.org/releases) is `v2026.1.5`. To see what isn't yet on production, navigate to <https://github.com/ieee-vgtc/ieeevis.org/compare/v2026.1.5...vis2027>.
 
 Web will attempt to make this link when sending pending approval requests to the core committee to make it easier to see what has changed in the last week.

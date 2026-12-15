@@ -5,11 +5,11 @@
 
 export const features = {
   weekOfVis: {
-    enabled: true,
+    enabled: false,
     sourceType:
       //
-      // "localTest",
-      "prod",
+      "localTest",
+    // "prod",
     // The prod sources are raw table dumps (see src/scripts/get-data.sh); the
     // session/event/room/timeblock/slot files are merged into a program by
     // fetchAllSessions. The localTest sources are a previous year's already
@@ -45,6 +45,8 @@ export const features = {
   activePathOverrides: [
     // "/info/invited-speakers/keynote-speaker",
     // "/info/awards/best-paper-awards",
+    // "/info/awards/vgtc-awards",
+    // "/info/awards/test-of-time-awards",
   ],
 
   /**
@@ -59,24 +61,29 @@ export const features = {
    *   /info/awards/best-paper-awards
    */
   inactivePathPrefixes: [
+    "/info/program/papers_list/",
+    "/info/program/panels/",
+    "/info/program/week-at-a-glance/",
+
     "/info/awards",
-    // "/info/invited-speakers",
+    "/info/invited-speakers",
     "/info/local-events",
     "/info/plenary",
-    // "/info/presenter-information",
-    // "/info/program",
-    // "/info/registration-and-travel",
+    "/info/presenter-information",
+    "/info/program",
+    "/info/inclusion",
+    "/info/registration-and-travel",
     "/info/social-events",
     "/info/visinpractice/",
     // for working on the program pages, we want to disable the program page until it's ready
-    // "/program",
+    "/program",
   ],
 } as const;
 
 export type Features = typeof features;
 
 /**
- * Strips the configured base path (e.g. "/year/2026") from a pathname so
+ * Strips the configured base path (e.g. "/year/2027") from a pathname so
  * `inactivePathPrefixes`/`activePathOverrides` can be written as plain paths
  * regardless of deployment base.
  */
@@ -93,16 +100,24 @@ export function stripBaseURL(pathname: string): string {
  * results, etc.
  */
 export function isPathInactive(pathWithoutBase: string): boolean {
-  const isOverridden = (
-    features.activePathOverrides as readonly string[]
-  ).includes(pathWithoutBase);
+  const path = trimTrailingSlash(pathWithoutBase);
+
+  const isOverridden = (features.activePathOverrides as readonly string[]).some(
+    (override) => trimTrailingSlash(override) === path,
+  );
 
   if (isOverridden) {
     return false;
   }
 
-  return features.inactivePathPrefixes.some(
-    (prefix) =>
-      pathWithoutBase === prefix || pathWithoutBase.startsWith(prefix + "/"),
-  );
+  return features.inactivePathPrefixes.some((rawPrefix) => {
+    const prefix = trimTrailingSlash(rawPrefix);
+    return path === prefix || path.startsWith(prefix + "/");
+  });
+}
+
+// "/info/awards/" and "/info/awards" are the same page (pagefind result URLs
+// and directory-style routes carry the slash; the config entries may or may not).
+function trimTrailingSlash(path: string): string {
+  return path.length > 1 ? path.replace(/\/+$/, "") : path;
 }

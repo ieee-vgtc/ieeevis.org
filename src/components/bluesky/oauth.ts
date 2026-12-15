@@ -1,5 +1,5 @@
 /**
- * Bluesky login for the discussion, done entirely in the browser.
+ * Bluesky sign-in for the discussion, done entirely in the browser.
  *
  * The site is a public OAuth client: there is no server-side session, the
  * tokens live in the reader's own browser (IndexedDB, managed by
@@ -11,9 +11,12 @@
  * Bluesky needs to fetch the client's metadata from the `client_id` URL, so
  * the metadata is served by `src/pages/oauth/client-metadata.json.ts` and the
  * same object is built here for the browser, both from the deployment's own
- * origin. Deriving it from the origin (like `getAuth0Config`) is what lets
- * production, a local checkout and a deploy preview each act as their own
- * client without per-environment configuration.
+ * origin. Deriving it from the origin is what lets production, a local
+ * checkout and a deploy preview each act as their own client without
+ * per-environment configuration — unlike Auth0 sign-in (`../../lib/auth0Client.ts`),
+ * which needs one application (and one PUBLIC_AUTH0_CLIENT_ID) registered for
+ * every origin up front, since Auth0 has no equivalent of a client-metadata
+ * URL to read it from automatically.
  *
  * The OAuth login page lives on the reader's PDS (bsky.social for most). Where
  * that host is unreachable the login simply fails, and the guest composer
@@ -70,7 +73,7 @@ export function buildClientMetadata(
 ): OAuthClientMetadataInput {
   return {
     client_id: `${origin}${base}${METADATA_PATH}`,
-    client_name: "IEEE VIS 2026",
+    client_name: "IEEE VIS 2027",
     client_uri: `${origin}${base}/`,
     redirect_uris: [`${origin}${base}${CALLBACK_PATH}`],
     scope: OAUTH_SCOPE,
@@ -85,8 +88,9 @@ export function buildClientMetadata(
 /**
  * A local checkout cannot serve `https://` metadata, so it uses the loopback
  * client that ATProto defines for development: the client id encodes the
- * redirect URI and scope, and Bluesky reads nothing from the site. The library
- * requires the page to be on `127.0.0.1`, not `localhost`, and moves it there.
+ * redirect URI and scope, and Bluesky reads nothing from the site. The login
+ * returns to `127.0.0.1`, not `localhost`, so open the dev server there: a
+ * session stored on one origin is not visible from the other.
  */
 function isLoopback(hostname: string): boolean {
   return (
@@ -122,10 +126,14 @@ function getClient(): Promise<BrowserOAuthClient> {
 
 /** Whether this browser holds a Bluesky session — without loading the library. */
 export function hasStoredSession(): boolean {
+  return Boolean(readStoredSub());
+}
+
+function readStoredSub(): string | null {
   try {
-    return Boolean(window.localStorage.getItem(STORED_SUB_KEY));
+    return window.localStorage.getItem(STORED_SUB_KEY);
   } catch {
-    return false;
+    return null;
   }
 }
 
@@ -133,31 +141,71 @@ let initPromise: Promise<OAuthSession | null> | null = null;
 
 /**
  * The stored session, refreshed if needed, or null when there is none. Shared
- * across every discussion on the page, since the library must process a login
- * callback at most once.
+ * across every discussion on the page.
+ *
+ * Calls `restore` rather than the library's `initRestore`, which removes
+ * `STORED_SUB_KEY` on *any* error, including a request to Bluesky that merely
+ * failed to load. The tokens survive such an error in IndexedDB, but with the
+ * key gone `hasStoredSession` reports no session on every later page, so one
+ * dropped request on a flaky network signed the reader out for good.
+ * `restore` leaves the key alone on failure, and the library still removes it
+ * whenever it deletes the session itself (refresh rejected, revoked, invalid),
+ * so a network failure only costs this page and the next load tries again.
+ * (`initRestore` also moves a loopback dev server from `localhost` to
+ * `127.0.0.1`; on `localhost` there is never a stored key to restore.)
  */
 export function restoreSession(): Promise<OAuthSession | null> {
-  initPromise ??= getClient().then(async (client) => {
-    const result = await client.initRestore();
-    return result?.session ?? null;
+  initPromise ??= getClient().then((client) => {
+    const sub = readStoredSub();
+    return sub ? client.restore(sub) : null;
   });
   return initPromise;
 }
 
 /**
+ * A login that did not complete. `returnTo` is the path the reader started
+ * from when Bluesky still sent it back (e.g. the reader cancelled), else null.
+ */
+export class LoginCallbackError extends Error {
+  constructor(
+    readonly returnTo: string | null,
+    readonly cancelled: boolean,
+    options?: { cause?: unknown },
+  ) {
+    super("The Bluesky sign-in did not complete.", options);
+  }
+}
+
+/**
  * Finish a login on the callback page. Returns the session and the path the
- * reader started from, which rode along as the OAuth `state`.
+ * reader started from, which rode along as the OAuth `state`. Throws a
+ * `LoginCallbackError` when the login did not complete.
  */
 export async function completeLogin(): Promise<{
   session: OAuthSession;
   returnTo: string;
 }> {
   const client = await getClient();
-  const result = await client.initCallback();
-  return {
-    session: result.session,
-    returnTo: safeReturnTo(result.state, siteBase() || "/"),
-  };
+  try {
+    const result = await client.initCallback();
+    return {
+      session: result.session,
+      returnTo: safeReturnTo(result.state, siteBase() || "/"),
+    };
+  } catch (error) {
+    // Already loaded by getClient, so this costs nothing.
+    const { OAuthCallbackError } =
+      await import("@atproto/oauth-client-browser");
+    const callbackError =
+      error instanceof OAuthCallbackError ? error : undefined;
+    throw new LoginCallbackError(
+      callbackError?.state
+        ? safeReturnTo(callbackError.state, siteBase() || "/")
+        : null,
+      callbackError?.params.get("error") === "access_denied",
+      { cause: error },
+    );
+  }
 }
 
 /**

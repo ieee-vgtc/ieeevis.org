@@ -43,12 +43,16 @@ export default function Footer({
               </a>
             </>
           )}
-          .
+          . You can also view the{" "}
+          <a href="/info/contributing" className="link">
+            docs
+          </a>{" "}
+          on how to update these pages.
         </div>
       </div>
 
       {/* <!-- Footer Starts --> */}
-      <div className="bg-secondary">
+      <div className="bg-secondary text-black">
         <div className="container py-12 md:py-16 flex flex-col md:flex-row">
           <div
             className="footer__header flex flex-col sm:flex-1 flex-initial pr-0 md:pr-10 lg:pr-16 mb-4 md:mb-0 pb-8 md:pb-0
@@ -57,8 +61,8 @@ export default function Footer({
             <div>
               <a href="/">
                 <img
-                  src={`${import.meta.env.BASE_URL}/assets/vis2026_logo_white.svg`}
-                  alt="VIS 2026"
+                  src={`${import.meta.env.BASE_URL}/assets/vis2027_logo_black.svg`}
+                  alt="VIS 2027"
                   width="150"
                 />
               </a>

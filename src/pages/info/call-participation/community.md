@@ -31,24 +31,24 @@ Example VisBuddies activities include:
 
 ### <a name="job-flyers"></a>Job Posting
 
-We will collect job postings and display them on the [Job Posting page](https://ieeevis.org/year/2026/info/community/jobs/) throughout the VIS 2026 meeting.
+We will collect job postings and display them on the [Job Posting page](https://ieeevis.org/year/2027/info/community/jobs/) throughout the VIS 2027 meeting.
 
 [VIS Community Job Posting Form](https://forms.gle/7JRMnv5Z9UwcQFuj6)
 
-To submit a posting, please use the form above. Postings will be updated every couple of days on the [Job Posting page](https://ieeevis.org/year/2026/info/community/jobs/).
+To submit a posting, please use the form above. Postings will be updated every couple of days on the [Job Posting page](https://ieeevis.org/year/2027/info/community/jobs/).
 
 ### <a name="meetups"></a>Meetups
 
 Do you want to meet people who share the same interests as you, discuss a topic that you care about or that brings the visualization community forward, or share viewpoints and experiences to foster community building? If yes, organize a meetup!
 
-[Meetups info](https://ieeevis.org/year/2026/info/call-participation/meetups/)
+[Meetups info](https://ieeevis.org/year/2027/info/call-participation/meetups/)
 
 ### Contact
 
-For more information, contact IEEE VIS 2026 Community/Meetups/Elections Chairs:
+For more information, contact IEEE VIS 2027 Community/Meetups/Elections Chairs:
 
-- Kyle Hall, _Temple University_
 - Lijie Yao, _Xi’an Jiaotong-Liverpool University_
 - Carmen Hull, _Northeastern University_
+- Takanori Fujiwara, _University of Arizona_
 
 email: [community@ieeevis.org](mailto:community@ieeevis.org)

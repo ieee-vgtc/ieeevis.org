@@ -48,16 +48,16 @@ To propose a meetup, please send:
 
 Submit proposals to: [community@ieeevis.org](mailto:community@ieeevis.org)
 
-Proposals are reviewed on a rolling basis. Early submission: September 1, 2026; Rolling Submission: From September 2, 2026 to September 25, 2026; Notification: September 30, 2026.
+Proposals are reviewed on a rolling basis. Early submission: September 1, 2027; Rolling Submission: From September 2, 2027 to September 25, 2027; Notification: September 30, 2027.
 
 ---
 
 ### Contact
 
-For more information, contact IEEE VIS 2026 Community/Meetups/Elections Chairs:
+For more information, contact IEEE VIS 2027 Community/Meetups/Elections Chairs:
 
-- Kyle Hall, _Temple University_
 - Lijie Yao, _Xi’an Jiaotong-Liverpool University_
 - Carmen Hull, _Northeastern University_
+- Takanori Fujiwara, _University of Arizona_
 
 email: [community@ieeevis.org](mailto:community@ieeevis.org)

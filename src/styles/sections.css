@@ -44,7 +44,7 @@
     bottom: -64px;
     /* Fixes a 1px gap in Chrome */
     clip-path: polygon(100% 0, 100% 100%, 65px 100%, 0 0);
-    background-image: url("/year/2026/assets/theme/decorative_line_left.svg");
+    background-image: url("/year/2027/assets/theme/decorative_line_left.svg");
     background-repeat: no-repeat;
     background-position: 80px 20px;
   }
@@ -58,7 +58,7 @@
 }
 
 .section__content-wrapper--decorative {
-  background-image: url("/year/2026/assets/theme/decorative_line_right.svg");
+  background-image: url("/year/2027/assets/theme/decorative_line_right.svg");
   background-repeat: no-repeat;
   background-position: right top 50px;
 }
@@ -124,4 +124,39 @@
     border-right: 0px solid transparent;
     border-bottom: 62px solid white;
   }
+}
+
+/* Callout Banner: a raspberry banner for a page's one key pointer, e.g. the
+   "New to VIS?" link at the top of the registration page. */
+
+.callout-banner {
+  @apply bg-secondary text-black;
+  padding: 1.25rem 1.5rem 1.5rem;
+  margin-bottom: 2rem;
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    100% calc(100% - 18px),
+    calc(100% - 18px) 100%,
+    0 100%
+  );
+}
+
+.callout-banner p {
+  @apply mb-2;
+}
+
+.callout-banner__title {
+  @apply font-display font-bold text-2xl;
+  line-height: 1.15;
+}
+
+/* Navy text on white is 11.9:1. */
+.callout-banner .button {
+  @apply bg-white mt-2 text-base;
+  color: #23356d;
+}
+
+.callout-banner .button:hover {
+  @apply bg-accent-secondaryBackground;
 }

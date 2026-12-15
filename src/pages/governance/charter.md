@@ -1,5 +1,5 @@
 ---
-title: IEEE Governance Structure
+title: IEEE VIS Charter
 description: Learn about the IEEE VIS governance structure, outlined in the IEEE VIS Charter, unifying VAST, InfoVis, and SciVis.
 contact: vsc@ieeevis.org
 layout: /src/layouts/PageLayout.astro
@@ -83,7 +83,7 @@ The main routine responsibilities of the VSC are:
 - Conference Oversight:
   - Multi-year operational aspects of VIS (finance, web, archives, etc.)
 
-  - Decisions about future General Chair(s) and conference locations in line with [IEEE VIS Bid Guidelines](https://ieeevis.org/year/2026/governance/bids/).
+  - Decisions about future General Chair(s) and conference locations in line with [IEEE VIS Bid Guidelines](https://ieeevis.org/year/2027/governance/bids/).
 
   - OC appointments which are not already appointed by GCs.
 

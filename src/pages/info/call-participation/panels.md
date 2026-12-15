@@ -7,7 +7,7 @@ active_nav: "Contribute"
 sidebar: call-for-participation
 ---
 
-IEEE VIS 2026 Panels should address contemporary, important and/or controversial debates, issues and applications in visualization and related topics. In particular, we invite panels that:
+IEEE VIS 2027 Panels should address contemporary, important and/or controversial debates, issues and applications in visualization and related topics. In particular, we invite panels that:
 
 - Bring together interest groups and discuss cross-cutting issues that are of interest to the broad VIS community
 - Connect visualization with interesting application fields
@@ -46,13 +46,13 @@ We encourage you to review accepted tutorials from recent conferences: [2025](ht
 
 | Date                    | Activity                            |
 | ----------------------- | ----------------------------------- |
-| Friday, June 26, 2026   | Proposal Submission                 |
-| Friday, July 24, 2026   | Notification                        |
-| Friday, August 21, 2026 | Final Submission of Panel Summaries |
+| Friday, June 26, 2027   | Proposal Submission                 |
+| Friday, July 24, 2027   | Notification                        |
+| Friday, August 21, 2027 | Final Submission of Panel Summaries |
 
 All deadlines are at 11:59pm (23:59) AoE **Anywhere on Earth [(AoE)](https://time.is/Anywhere_on_Earth) (same as 2025)**.
 
 ## Chairs
 
 - Soumya Dutta, _Indian Institute of Technology Kanpur, India_
-- Qianwen Wang, _University of Minnesota, USA_
+- Nivan Ferreira, _Universidade Federal de Pernambuco, Brazil_
