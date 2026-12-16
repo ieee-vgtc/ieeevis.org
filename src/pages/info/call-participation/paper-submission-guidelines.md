@@ -54,7 +54,7 @@ Make sure that you carefully read both the descriptions for each of the [six are
 
 <!-- blog post -->
 
-- We will continue to allow the submission of [Supplemental Materials](#supplemental-material) up to April 7, as an additional appendix file. New this year: authors should now include a subsection, titled ``Supplemental Material Pointers'' in the additional 2 pages of content. This section should NOT be the supplemental material, but only links and a brief description of what is contained within the supplemental materials.
+- We will continue to allow the submission of [Supplemental Materials](#supplemental-material) up to April 7, as an additional appendix file. New this year: authors should now include a subsection, titled "Supplemental Material Index" in the additional 2 pages of content. This section should NOT be the supplemental material, but only links and a brief description of what is contained within the supplemental materials.
 
 - Policies around the use of AI in research continue to evolve. Please carefully review the updates to [Use of Generative AI in Paper Writing](#use-of-generative-ai-in-paper-writing).
 
@@ -80,7 +80,7 @@ Note that submission information—including title, abstract, and author(s)—**
 
 When submitting your abstract (for the March 21 deadline) you will be asked to provide a complete list of authors even when submitting an anonymized version of the manuscript. The author information is used to detect conflicts of interest when assigning papers to program committee members and reviewers, so it must be complete by the time abstracts are submitted. Adding additional authors after the abstract deadline or the final acceptance of a paper is NOT permitted (and not possible in PCS). However, minor edits to title, abstract, and author order are allowed throughout the reviewing process, especially when requested by the reviewers.
 
-VIS papers are **strictly** limited to up to 9 pages of content plus up to 2 pages of further material. These final two pages include references, links to supplemental material, figure credits, and acknowledgements sections. Papers may be shorter than this limit. See [below](#page-length-restrictions) for more details.
+VIS papers are **strictly** limited to up to 9 pages of content plus up to 2 pages of further material. These final two pages include references, supplemental materials index, figure credits, and acknowledgements sections. Papers may be shorter than this limit. See [below](#page-length-restrictions) for more details.
 
 ## Preparing Your Paper
 
@@ -130,24 +130,39 @@ Example Contribution Types
 - Contributing scientific expertise and/or methodological feedback
 - Contributing to early idea development
 
+Please also see a recent discussion related to them:
+
+Mara Solen, Wesley Willett, Andrew M McNutt. [Considering Contribution Statements in Visualization and HCI Research](https://arxiv.org/abs/2608.12792). BELIV 2026.
+
+**Contribution Statements Generators**
+
+While not required to use, there are two different sites authors may find helpful in generating their contribution statements:
+
+- [https://wjwillett.net/misc/matrix-builder.html](https://wjwillett.net/misc/matrix-builder.html)
+- [https://contrib-builder.netlify.app/](https://contrib-builder.netlify.app/)
+
 **Retrospective Examples of Potential Contribution Statements**
 
 Medina Lamkin, Heer Patel, Sayamindu Dasgupta, Leilani Battle. [What Do Visualization Instructors Want Students to Learn? Introducing a Concept Inventory for Visualization Design](https://arxiv.org/abs/2608.20090).
 VIS 2026 paper, to appear.
 
-> Contributions: M.L. designed and conducted the survey and interview study, analyzed the survey and study data, and developed the concept inventory. H.P. provided feedback on the survey and interview study and helped analyze the survey data. L.B. and S.D. oversaw the project and provided feedback on the survey, concept inventory, interview study, and data analyses. All authors helped write and revise the paper.
+<blockquote style="font-size: 1rem;">
+Contributions: M.L. designed and conducted the survey and interview study, analyzed the survey and study data, and developed the concept inventory. H.P. provided feedback on the survey and interview study and helped analyze the survey data. L.B. and S.D. oversaw the project and provided feedback on the survey, concept inventory, interview study, and data analyses. All authors helped write and revise the paper. 
+</blockquote>
 
 Ziwei Dong, Keke Wu, Leilani Battle, Emily Wall. [Evaluating Behavior Change Interventions for Responsible Data Science](https://dl.acm.org/doi/full/10.1145/3772318.3791566). CHI 2026.
 
-> Contributions: Z.D. designed and conducted the user study and analyzed the study data. K.W., L.B., and E.W. provided feedback on the study design and analysis methods. Z.D. wrote the first drafts of the paper sections. All authors helped revise the paper.
+<blockquote style="font-size: 1rem;">
+Contributions: Z.D. designed and conducted the user study and analyzed the study data. K.W., L.B., and E.W. provided feedback on the study design and analysis methods. Z.D. wrote the first drafts of the paper sections. All authors helped revise the paper.
+</blockquote>
 
 The VSC will be piloting the inclusion of author contribution statements over the next year (2027), to assess their value and feasibility of making them required in the future.
 
 ### Supplemental Material
 
-We encourage the use of digital video to enhance a submission, particularly if part or all of the work addresses interactive techniques. Submission of code, data, evaluation protocols, or other supplemental material to increase the scrutiny of the work is encouraged. Authors are urged to make available salient parameter settings of pertinent algorithms and ideally obtain results using open source data. If specific datasets are employed, we ask that a version of these be made available where possible. Authors should not alter any supplemental materials, even externally linked supplemental material (e.g., material on OSF or GitHub repositories), after the submission deadline for this material.
+We encourage the use of digital video to enhance a submission, particularly if part or all of the work addresses interactive techniques. Submission of code, data, evaluation protocols, or other supplemental material to increase the scrutiny of the work is encouraged. Authors are urged to make available salient parameter settings of pertinent algorithms and ideally obtain results using open source data. If specific datasets are employed, we ask that a version of these be made available where possible. Authors should not alter any supplemental materials, even externally linked supplemental material (e.g., material on GitHub repositories), after the submission deadline for this material.
 
-A section "Supplemental Materials Pointers" may be included in the additional 2 pages of content. This section should only have links or explanations, but not the supplemntal materials themselves.
+A section "Supplemental Materials Index" may be included in the additional 2 pages of content. This section should only have links or explanations, but not the supplemental materials themselves.
 
 While most reviewers will take supplemental material into account when conducting their reviews, the authors should ensure that their submission will stand on its own even without the supplemental material.
 
@@ -206,7 +221,7 @@ For more details on the IEEE VIS Junior Reviewer program, see this [guide](/year
 
 ### Opt-in Publishing of Anonymized Reviews
 
-Continuing in 2027, VIS allows authors of accepted papers to opt-in to having the anonymized reviews for their papers published in an OSF repository as supplemental material. The purpose of this initiative is to increase the transparency into the IEEE VIS publication process.
+Continuing in 2027, VIS allows authors of accepted papers to opt-in to having the anonymized reviews for their papers published in as supplemental material. The purpose of this initiative is to increase the transparency into the IEEE VIS publication process.
 
 In practice, during final submission of the camera-ready version of your accepted paper, you will have to check a box in the submission form to allow reviews to be collected and published with your paper. Only papers for which authors agree and all reviewers explicitly agree to having their review published can be included. It is possible that one or more reviewers will disagree even if you as an author have opted in. The VIS papers chairs have no mechanism to enforce acceptance; this by necessity requires consent by all parties.
 
@@ -234,7 +249,7 @@ All authors will therefore be required to certify on the submission form that th
 
 Self-plagiarism, which is verbatim copying of text from the authors’ own prior work, is disallowed in many cases but legitimate in others.
 
-- **Preprint**: If the previous paper is a non-published preprint (for example on public repositories such as arXiv or OSF or an institutional repository such as HAL) or technical report (hosted by a specific university or organization) that does not appear in any publisher’s digital library, and the authors are identical or mostly overlapping, no citation is necessary and copying of text **is allowed**.
+- **Preprint**: If the previous paper is a non-published preprint (for example on public repositories such as arXiv or an institutional repository such as HAL) or technical report (hosted by a specific university or organization) that does not appear in any publisher’s digital library, and the authors are identical or mostly overlapping, no citation is necessary and copying of text **is allowed**.
 - **Thesis**: If the previous paper was a thesis or dissertation, and the student is an author/co-author of the work, the work should be cited and copying of text **is allowed**.
 - **Non-archival**: If the previous paper appears at a non-archival and lightly-reviewed or non-reviewed venue such as posters, alt.chi/alt.vis, or other non-archived workshops, and the author list is identical or mostly overlapping, the work should be cited and copying of text **is allowed**.
 - **Published**: If the previous paper has gone through peer review by an established publisher and is archived in the publisher’s digital library, copying of text **is not allowed**.

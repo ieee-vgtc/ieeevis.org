@@ -31,7 +31,7 @@ Descriptors in the paper submission and review system (PCS) are meant to help ma
 
 When submitting a paper in the submission system, the corresponding author will have to select descriptors to describe the expertise required to review their paper. Note that this is a change from the descriptor usage pre-2020 where authors were asked to describe the content of their paper. Instead, authors should imagine that the list of descriptors is preceded by the following phrase:
 
-_“A reviewer judging my work should have expertise related to…”_
+_“A reviewer judging my work should have expertise related to...”_
 
 Authors can choose **any number of descriptors** to define required expertise. Descriptors can also be combined to describe a specific required expertise (see examples below).
 
@@ -47,17 +47,20 @@ _“I have the following level of expertise related to...”_
 
 and then **for each descriptor** select an expertise rating among four options:
 
-- **None:** I have not published on or read enough papers related to the descriptor to feel comfortable giving advice as a reviewer. **(0 points)**
-- **Limited:** I have limited experience and knowledge related to the descriptor. I can give some advice as a reviewer but not about specific details. **(1 point)**
-- **Competent:** I feel competent to give input as a reviewer on at least some topics covered by this descriptor. I understand and can discuss topics related to this descriptor. **(2 points)**
 - **Expert:** I am an expert in topics covered by this descriptor. I can provide guidance, troubleshoot and answer questions related to this descriptor or contexts where it is used. **(5 points)**
+- **Competent:** I feel competent to give input as a reviewer on at least some topics covered by this descriptor. I understand and can discuss topics related to this descriptor. **(2 points)**
+- **Limited:** I have limited experience and knowledge related to the descriptor. I can give some advice as a reviewer but not about specific details. **(1 point)**
+- **None:** I have not published on or read enough papers related to the descriptor to feel comfortable giving advice as a reviewer. **(0 points)**
 
-Reviewers have a maximum of **75 points** to distribute among descriptors.
+Reviewers have a maximum of **75 points** to distribute among descriptors. This budget is intended to balance both your **knowledge** and **willingness** to review in this expertise area.
 
 Reviewers can also specify **additional expertise descriptors** in provided text fields. These additional descriptors cannot be taken into account by the paper-matching algorithm and, therefore, will not be used to automatically recommend papers to a reviewer but paper chairs and PC members might take them into account for manual assignments from papers to reviewers and they will be used to collect data on future iterations of the descriptor set.
 
 ## Descriptors
 
+Please see PCS for the updated list of descriptors.
+
+<!--
 Following is the complete list of descriptors with a description for each:
 
 ### Data Types and Their Use in Visualization and Visual Analytics
@@ -157,3 +160,5 @@ Following is the complete list of descriptors with a description for each:
 - **Specific Computing and Rendering Hardware** (Hardware): how to use specific computing or rendering hardware for visualization (CPU/GPU clusters, etc)
 - **Uncertainty Visualization** (Uncertainty): visually communicating uncertainty (of data, models, algorithmic results, or the visualization process)
 - **OtherTopic**: a visualization/visual analytics related topic/technique that does not reasonably fit in any category above
+
+-->
